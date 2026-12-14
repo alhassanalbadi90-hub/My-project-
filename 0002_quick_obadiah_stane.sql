@@ -1,0 +1,1 @@
+CREATE INDEX `ledger_entries_owner_idx` ON `ledger_entries` (`ownerOpenId`);

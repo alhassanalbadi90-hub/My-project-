@@ -1,0 +1,1003 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@custom-variant dark (&:is(.dark *));
+@theme inline {--radius-sm:calc(var(--radius) - 4px);--radius-md:calc(var(--radius) - 2px);--radius-lg:var(--radius);--radius-xl:calc(var(--radius) + 4px);--color-background:var(--background);--color-foreground:var(--foreground);--color-primary:var(--primary);--color-primary-foreground:var(--primary-foreground);--color-border:var(--border);--color-input:var(--input);--color-ring:var(--ring)}
+:root{--radius:1rem;--background:#f5f7f2;--foreground:#25312c;--primary:#176c53;--primary-foreground:#fff;--border:#e4e9e1;--input:#edf0e9;--ring:#176c53}
+*{box-sizing:border-box}html{background:#f5f7f2}body{margin:0;color:#25312c;font-family:Tahoma,"Arial",sans-serif;font-size:14px;line-height:1.55}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.6;cursor:not-allowed}.appShell{min-height:100vh;padding-bottom:84px}.topHero{height:270px;margin:18px 22px 0;padding:20px 36px 32px;position:relative;overflow:hidden;border-radius:26px;background:linear-gradient(108deg,#073b71e8 0%,#0b5782c9 60%,#176f83b8 100%),url("/manus-storage/public/async-images/AEo91nfOK3nnYUsIgj83aI/image-1.webp") center 48%/cover no-repeat;color:#fff;box-shadow:0 16px 40px #1d634220}.topHero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 8% 110%,#b2d66c24 0 24%,transparent 24.5%),radial-gradient(ellipse at 96% 0%,#b2d66c18 0 19%,transparent 19.5%);pointer-events:none}.heroTop,.heroContent{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between}.heroTop{height:50px}.brand{display:flex;align-items:center;gap:8px;font-size:23px;font-weight:800;letter-spacing:-1px}.brandDot{color:#c0dc87}.brandMark{display:grid;place-items:center;width:46px;height:46px;color:#1b7458;background:#d7eac3;border-radius:15px}.brandMark.small{width:34px;height:34px;border-radius:11px}.brandMark svg{width:22px;height:22px}.brandMark.small svg{width:18px}.heroActions{display:flex;align-items:center;gap:12px}.datePill{display:flex;align-items:center;gap:7px;color:#e1eee9;font-size:12px}.roundBtn{border:1px solid #ffffff40;background:#ffffff12;color:inherit;border-radius:50%;width:38px;height:38px;display:grid;place-items:center}.roundBtn svg{width:18px}.avatar{width:36px;height:36px;border:1px solid #ffffff70;border-radius:50%;background:#d7eac3;color:#1b7458;font-weight:bold}.heroContent{align-items:flex-end;margin-top:38px}.eyebrow{display:block;color:#75847b;text-transform:none;font-size:11px;font-weight:700;letter-spacing:.07em}.heroEye{color:#c1d9cb}.heroContent h1{font-size:30px;margin:7px 0 3px;letter-spacing:-1px}.heroContent p{margin:0;color:#cee0d7;font-size:13px}.heroBalance{width:235px;padding:14px 17px;border:1px solid #ffffff27;border-radius:18px;background:#ffffff10;backdrop-filter:blur(9px)}.heroBalance>span{display:block;color:#d0e1d9;font-size:11px}.heroBalance strong{display:block;font-size:25px;margin:3px 0}.heroBalance strong small{font-size:12px;color:#d0e1d9}.heroBalance .heroTrend{display:flex;align-items:center;gap:5px;color:#d0e1d9;font-size:10px}.heroOrnament{position:absolute;left:32%;bottom:-74px;width:180px;height:180px;border:1px solid #ffffff12;border-radius:50%}.heroOrnament span{position:absolute;inset:18px;border:1px solid #ffffff10;border-radius:50%}.heroOrnament span:nth-child(2){inset:38px}.heroOrnament span:nth-child(3){inset:58px}.mainContent{max-width:1450px;margin:0 auto;padding:29px 30px}.sectionHeading{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.sectionHeading h2{font-size:20px;margin:2px 0 0;letter-spacing:-.4px}.addBtn,.primaryBtn{background:#176c53;color:#fff;border:0;border-radius:12px;padding:11px 17px;display:inline-flex;gap:8px;align-items:center;font-weight:700;box-shadow:0 5px 13px #176c5320}.addBtn:hover,.primaryBtn:hover{background:#11573f}.statsRow{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:32px}.statCard{background:#fff;border:1px solid #e7ebe5;border-radius:17px;padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:0 3px 14px #24352c05}.statIcon{width:40px;height:40px;border-radius:13px;display:grid;place-items:center}.statIcon.green{background:#edf5e9;color:#51843f}.statIcon.red{background:#fff0ed;color:#ca6a55}.statIcon.blue{background:#eaf2f5;color:#3f7485}.statIcon.sand{background:#f6f0e3;color:#aa8542}.statCard small,.statCard strong{display:block}.statCard small{font-size:11px;color:#77837c}.statCard strong{font-size:20px;margin-top:2px}.statCard em{font-size:10px;color:#929c95;font-style:normal;font-weight:500}.contentLayout{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:24px}.compact{margin-bottom:14px}.compact h2{font-size:17px}.textBtn{background:none;border:0;display:inline-flex;align-items:center;gap:5px;color:#477b5a;font-size:12px;font-weight:bold}.projectGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.projectCard{position:relative;min-height:100px;padding:16px;border:1px solid #e5eae3;border-radius:17px;text-align:right;display:flex;align-items:flex-start;gap:12px;background:#fff;overflow:hidden;transition:transform .18s,border-color .18s,box-shadow .18s}.projectCard:hover{transform:translateY(-2px);box-shadow:0 9px 22px #1a3a2810}.projectCard.chosen{border-color:#77a682;box-shadow:0 0 0 2px #8fb79730}.projectIcon{flex:none;width:41px;height:41px;border-radius:14px;display:grid;place-items:center}.projectCard.sage .projectIcon{background:#e8f2e2;color:#518441}.projectCard.blue .projectIcon{background:#e9f1f4;color:#4b8292}.projectCard.amber .projectIcon{background:#faf1de;color:#ad8641}.projectCard.rose .projectIcon{background:#faece8;color:#bb7762}.projectMeta{display:grid;gap:1px;padding-top:1px}.projectMeta strong{font-size:14px}.projectMeta small{font-size:10px;color:#819087}.projectValue{position:absolute;right:70px;bottom:13px;font-size:12px;font-weight:700;color:#506b58}.projectValue small{font-weight:400;color:#8b978f;font-size:9px}.projectArrow{position:absolute;left:13px;top:16px;color:#9ba99e}.projectIndex{position:absolute;left:15px;bottom:12px;font-size:9px;color:#bdc8bf}.listHeading{margin-top:31px}.searchBox{height:36px;min-width:190px;padding:0 10px;display:flex;align-items:center;gap:7px;color:#849087;border:1px solid #e5eae3;border-radius:10px;background:#fff}.searchBox input{width:100px;border:0;outline:0;background:transparent;font-size:11px}.activityList{border:1px solid #e6ebe4;border-radius:16px;background:#fff;overflow:hidden}.activityItem{min-height:68px;display:flex;align-items:center;gap:12px;padding:11px 15px;border-bottom:1px solid #f0f2ef}.activityItem:last-child{border-bottom:0}.activityIcon{width:36px;height:36px;flex:none;border-radius:12px;display:grid;place-items:center;background:#f0f3ef;color:#859387}.activityIcon.income,.activityIcon.sale{background:#eaf4e8;color:#4b854b}.activityIcon.expense{background:#fff0ed;color:#bd6d5b}.activityIcon.death{background:#f9e9e8;color:#bd625c}.activityName{flex:1;min-width:0}.activityName strong,.activityName small{display:block}.activityName strong{font-size:12px}.activityName small{font-size:10px;color:#869188}.activityNote{max-width:300px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.activityAmount{font-size:13px;font-weight:700;color:#b76f61;white-space:nowrap}.activityAmount.positive{color:#4f8458}.activityAmount small{font-size:9px;font-weight:400}.deleteEntry{border:0;background:none;color:#bdc4be;padding:5px}.deleteEntry:hover{color:#bd625c}.emptyState{min-height:220px;display:grid;justify-items:center;align-content:center;text-align:center;padding:20px}.emptyIcon{width:48px;height:48px;border-radius:15px;background:#edf4ea;color:#57845b;display:grid;place-items:center;margin-bottom:9px}.emptyState strong{font-size:14px}.emptyState p{max-width:300px;color:#819087;font-size:11px;margin:4px 0 10px}.sidePanel{display:grid;align-content:start;gap:13px}.sideCard{padding:17px;border:1px solid #e6ebe4;border-radius:17px;background:#fff}.sideCard.highlight{background:#edf4e7;border-color:#e2ebdc}.sideIcon{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:#fff;color:#5e8752;margin-bottom:14px}.sideIcon svg{width:19px}.sideCard h3{font-size:18px;line-height:1.4;margin:8px 0}.sideCard p{font-size:11px;color:#748276;margin:0 0 13px}.progressLine{height:5px;border-radius:10px;background:#dce7d6;overflow:hidden}.progressLine span{height:100%;display:block;background:#58945c;border-radius:10px;transition:width .2s}.sideCard>small{font-size:10px;color:#718170;display:block;margin-top:7px}.animalRow{display:flex;align-items:center;gap:9px;padding:13px 0;border-bottom:1px solid #edf0eb}.animalRow>span{font-size:20px}.animalRow div{flex:1}.animalRow b,.animalRow small{display:block}.animalRow b{font-size:11px}.animalRow small{font-size:9px;color:#849087}.animalRow>strong{font-size:14px;color:#4e7956}.sideHint{display:block;color:#8b958e;font-size:9px;margin-top:10px}.sideTitle{display:flex;justify-content:space-between;color:#879188;margin-bottom:9px}.quick>button{width:100%;padding:8px 0;border:0;background:none;display:flex;align-items:center;gap:9px;text-align:right;font-size:11px;color:#48554b}.quick>button>svg{margin-right:auto;color:#adb7ae}.quickIcon{width:25px;height:25px;border-radius:8px;display:grid;place-items:center;background:#edf5ea;color:#508454;font-size:17px;font-weight:bold}.quickIcon.minus{background:#fff1ed;color:#bf6e59}.quickIcon.download{background:#edf1f6;color:#63808c}.footerNote{padding:18px 2px 0;display:flex;justify-content:space-between;color:#8c978f;font-size:10px}.footerNote span:first-child{display:flex;align-items:center;gap:5px;color:#64836b}.bottomNav{display:none}.modalBackdrop{position:fixed;inset:0;z-index:20;background:#17241dcc;display:grid;place-items:center;padding:18px;backdrop-filter:blur(3px)}.entryModal{width:min(530px,100%);max-height:90vh;overflow:auto;padding:23px;border-radius:21px;background:#fbfcf9;box-shadow:0 20px 60px #0003}.modalHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px}.modalHead h2{font-size:20px;margin:3px 0}.closeBtn{color:#68756c;border-color:#e3e8e0;background:#fff}.entryModal label{display:grid;gap:5px;margin:11px 0;font-size:11px;font-weight:700;color:#5c6a60}.entryModal input,.entryModal select,.entryModal textarea{width:100%;border:1px solid #e1e7df;border-radius:10px;padding:10px;background:#fff;color:#26352c;outline:none;font-size:12px}.entryModal input:focus,.entryModal select:focus,.entryModal textarea:focus{border-color:#77a682;box-shadow:0 0 0 3px #77a68220}.typePicker{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.typePicker button{border:1px solid #e3e8e1;border-radius:9px;padding:7px 9px;color:#77837a;background:white;font-size:10px}.typePicker button.selected{background:#176c53;color:#fff;border-color:#176c53}.formRow{display:grid;grid-template-columns:1fr 1fr;gap:10px}.presetTip{padding:8px 11px;border-radius:9px;color:#53784f;background:#eef5e8;font-size:10px}.modalActions{display:flex;gap:8px;justify-content:flex-start;margin-top:17px}.cancelBtn{background:white;border:1px solid #e2e8e0;border-radius:11px;padding:10px 16px;color:#738077}.toast{position:fixed;z-index:30;bottom:90px;left:20px;background:#1e4f3a;color:white;border-radius:11px;padding:12px 17px;display:flex;align-items:center;gap:8px;box-shadow:0 7px 24px #19382935}.loginPage{min-height:100vh;display:grid;place-items:center;padding:20px;background:radial-gradient(ellipse at 20% 10%,#d9e9ce,transparent 40%),#f5f7f2}.loginCard{width:min(460px,100%);padding:42px;border-radius:26px;background:#fff;border:1px solid #e7ebe5;box-shadow:0 20px 60px #1b402012}.loginCard .eyebrow{margin-top:24px;color:#718079}.loginCard h1{font-size:43px;line-height:1.25;margin:10px 0}.loginCard h1 em{font-style:normal;color:#39815b}.loginCard p{color:#748078;font-size:13px;line-height:1.8;margin-bottom:22px}.loginCard .primaryBtn{width:100%;justify-content:center;padding:13px}.loginCard small{display:block;text-align:center;color:#87938a;margin-top:13px;font-size:10px}.loading{height:100vh;display:grid;place-items:center;color:#65816d}
+@media(max-width:900px){.contentLayout{grid-template-columns:1fr}.sidePanel{grid-template-columns:repeat(3,1fr)}.sideCard{min-width:0}.heroBalance{width:210px}}
+@media(max-width:650px){body{font-size:13px}.appShell{padding-bottom:88px}.topHero{height:auto;min-height:244px;margin:8px 8px 0;padding:12px 17px 21px;border-radius:21px}.heroTop{height:43px}.mobileOnly{display:grid}.brand{margin-left:auto;margin-right:8px;font-size:20px}.heroActions{gap:7px}.datePill{font-size:10px}.heroActions .roundBtn{width:34px;height:34px}.avatar{width:32px;height:32px}.heroContent{margin-top:32px;align-items:flex-end;gap:12px}.heroContent h1{font-size:24px}.heroContent p{font-size:11px;max-width:190px}.heroBalance{width:145px;padding:11px;border-radius:14px}.heroBalance>span{font-size:9px}.heroBalance strong{font-size:18px}.heroBalance .heroTrend{font-size:8px}.heroOrnament{left:11%;bottom:-105px}.mainContent{padding:20px 13px}.sectionHeading{margin-bottom:13px}.sectionHeading h2{font-size:18px}.addBtn{padding:10px 11px;font-size:11px}.statsRow{grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:25px}.statCard{padding:11px;border-radius:14px;gap:9px}.statIcon{width:34px;height:34px;border-radius:11px}.statCard strong{font-size:17px}.statCard small{font-size:10px}.contentLayout{gap:18px}.projectGrid{gap:8px}.projectCard{min-height:100px;padding:12px;gap:8px;border-radius:15px}.projectIcon{width:35px;height:35px;border-radius:12px}.projectIcon svg{width:19px}.projectMeta strong{font-size:12px}.projectMeta small{font-size:9px;max-width:115px}.projectValue{right:55px;bottom:11px;font-size:11px}.projectArrow{left:9px;top:12px}.listHeading{margin-top:24px;align-items:flex-end}.searchBox{min-width:0;width:135px;height:32px;padding:0 7px;gap:4px}.searchBox input{width:70px;font-size:10px}.searchBox svg{width:13px}.activityItem{padding:10px;gap:8px}.activityIcon{width:32px;height:32px;border-radius:10px}.activityName strong{font-size:11px}.activityName small{font-size:9px}.activityAmount{font-size:11px}.deleteEntry{padding:3px}.sidePanel{grid-template-columns:1fr 1fr;gap:9px}.sideCard{padding:13px;border-radius:14px}.sideCard.highlight{grid-column:1/-1}.sideCard h3{font-size:16px}.sideCard p{font-size:10px}.quick{grid-column:1/-1}.quick>button{padding:6px 0}.footerNote{font-size:9px;padding-bottom:4px}.bottomNav{position:fixed;z-index:10;bottom:0;left:0;right:0;height:75px;display:flex;justify-content:space-around;align-items:center;padding:5px 7px max(5px,env(safe-area-inset-bottom));border-top:1px solid #e3e9e1;background:#fffffff2;backdrop-filter:blur(12px);box-shadow:0 -5px 24px #2038290a}.bottomNav button{border:0;background:transparent;color:#8a968d;display:flex;flex:1;height:58px;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:9px;white-space:nowrap}.bottomNav button.active{color:#28724e}.bottomNav button.active svg{background:#eaf3e6;box-sizing:content-box;padding:5px;border-radius:10px}.modalBackdrop{padding:10px}.entryModal{padding:18px;border-radius:18px;max-height:94vh}.formRow{gap:6px}.typePicker{gap:5px}.typePicker button{font-size:9px;padding:6px 7px}.loginCard{padding:30px}.loginCard h1{font-size:38px}}
+@media(max-width:390px){.heroBalance{width:128px}.heroContent h1{font-size:21px}.heroContent p{max-width:155px}.datePill{display:none}.projectMeta small{max-width:90px}.projectValue{font-size:10px}.bottomNav button{font-size:8px}}
+.brandButton{padding:0;border:0;background:none;color:#fff;font:inherit}.categoryGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.categoryCard{background:#eff5e9;border:1px solid #dce9d7;border-radius:16px;padding:13px}.categoryCard>strong{font-size:12px;color:#3a694b;display:block;padding:0 2px 8px}.categoryCard>div{display:grid;grid-template-columns:1fr 1fr;gap:5px}.categoryCard button{min-width:0;display:flex;align-items:center;justify-content:space-between;gap:4px;text-align:right;padding:7px 8px;border:1px solid #e4ece0;border-radius:9px;background:#fff;color:#536458;font-size:9px}.categoryCard button svg{flex:none;color:#93a38f}@media(max-width:650px){.categoryGrid{gap:8px}.categoryCard{padding:10px;border-radius:14px}.categoryCard>div{grid-template-columns:1fr}.categoryCard button{font-size:10px;padding:8px}.categoryCard>strong{font-size:11px}}
+.searchBox select{max-width:85px;border:0;border-right:1px solid #e7ebe5;background:transparent;color:#748078;outline:0;font-size:9px;padding:2px 4px}@media(max-width:650px){.searchBox{width:180px}.searchBox input{width:55px}.searchBox select{max-width:62px;font-size:8px}}
+/* Readable Arabic UI; use Sultan Normal when installed/licensed on the client device. */
+:root{--ui-font:"Sultan Normal","Sultan normal","Sultan",Tahoma,Arial,sans-serif}body,button,input,select,textarea{font-family:var(--ui-font);font-size:16px}.eyebrow{font-size:13px}.topHero{height:auto;min-height:145px;margin:18px 22px 0;padding:20px 36px 25px;border-radius:24px;background:#f0f5eb;color:#273a30;box-shadow:none}.topHero:after{opacity:.15}.dashboardHero .heroEye{color:#598064}.dashboardHero .heroContent p{color:#61756a}.dashboardHero .heroBalance{border-color:#dce7d9;background:#fff;color:#2c4436}.dashboardHero .heroBalance>span,.dashboardHero .heroBalance strong small,.dashboardHero .heroBalance .heroTrend{color:#64776a}.sectionHero{height:255px;min-height:255px;color:#fff;background-position:center;background-size:cover;background-repeat:no-repeat;box-shadow:0 14px 34px #163d301f}.sectionHero:after{opacity:.3;background:linear-gradient(0deg,#09241d86,transparent 70%)}.sectionHero.farm{background-image:linear-gradient(90deg,#062d25b8,#053c3270),url("/manus-storage/public/async-images/AEo91nfOK3nnYUsIgj83aI/image-1.webp")}.sectionHero.home{background-image:linear-gradient(90deg,#263c45ae,#214c5670),url("/manus-storage/public/async-images/eHC873voKaERHHwXooLuVs/image-1.webp")}.sectionHero.sheep{background-image:linear-gradient(90deg,#43341fae,#54402770),url("/manus-storage/public/async-images/eHC873voKaERHHwXooLuVs/image-2.webp")}.sectionHero.poultry{background-image:linear-gradient(90deg,#3b3228ae,#4b3c2c70),url("/manus-storage/public/async-images/eHC873voKaERHHwXooLuVs/image-3.webp")}.sectionHero .heroEye,.sectionHero .heroContent p{color:#f2f5ef}.sectionHero .heroBalance{color:#fff;background:#ffffff24;border-color:#ffffff55}.sectionHero .heroBalance>span,.sectionHero .heroBalance strong small,.sectionHero .heroBalance .heroTrend{color:#f2f5ef}.projectCard{min-height:180px;padding:17px;align-items:flex-end;color:#fff;background:#365747;border:0;isolation:isolate}.projectCard .projectImage{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .3s}.projectCard:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b211bdc 0%,#123a2b46 73%,#132b2133 100%);z-index:-1}.projectCard:hover .projectImage{transform:scale(1.04)}.projectIcon{width:50px;height:50px;background:#ffffffdc!important;color:#356947!important}.projectMeta{gap:3px}.projectMeta strong{font-size:19px;color:#fff}.projectMeta small{font-size:13px;color:#e6eee7}.projectValue{right:auto;left:48px;bottom:19px;color:white;font-size:16px}.projectValue small{color:#ecf3eb}.projectArrow,.projectIndex{color:#fff9}.sectionHeading h2{font-size:23px}.compact h2{font-size:21px}.statCard small{font-size:14px}.statCard strong{font-size:22px}.categoryGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.categoryCard{overflow:hidden;padding:0;background:#edf5e9;border:1px solid #d7e8d2;border-radius:18px}.categoryCard summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;min-height:65px;padding:16px 18px;color:#28573e;font-size:18px;font-weight:800}.categoryCard summary::-webkit-details-marker{display:none}.categoryCard[open] summary{border-bottom:1px solid #dce8d8}.categoryCard[open] summary svg{transform:rotate(180deg)}.categoryCard>div{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px}.categoryCard button{min-height:44px;font-size:15px;padding:9px 12px;border-radius:12px}.houseBudget{display:grid;grid-template-columns:minmax(215px,.7fr) minmax(0,1.5fr);gap:14px;margin:0 0 26px}.salaryCard,.fixedBills{padding:19px;border:1px solid #dce9d6;border-radius:18px;background:#eef5e8}.salaryCard{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:17px}.salaryCard strong{display:block;font-size:35px;color:#276246}.salaryCard strong small{font-size:16px}.salaryCard button,.billRow button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 13px;border:0;border-radius:11px;background:#1c7352;color:#fff;font-weight:bold;font-size:14px}.fixedBills{background:#fff;border-color:#e3e9df}.billHeading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}.billHeading .eyebrow{color:#345f44}.billHeading small{font-size:12px;color:#77867b}.billRow{min-height:57px;display:flex;align-items:center;gap:11px;border-top:1px solid #edf0eb}.billRow strong{flex:1;font-size:16px}.billRow b{font-size:16px;white-space:nowrap}.billRow b small{font-size:11px;color:#758278}.billIcon{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#eff5e9;color:#547d50}.billRow button{min-height:35px;padding:6px 11px;font-size:13px;background:#eaf3e7;color:#286244}.activityItem{min-height:76px}.activityName strong{font-size:15px}.activityName small{font-size:13px}.activityAmount{font-size:16px}.searchBox input{font-size:14px}.bottomNav button{font-size:13px}.sideCard{padding:20px}.sideCard p{font-size:14px}.sideCard h3{font-size:21px}.animalRow b{font-size:14px}.animalRow small{font-size:12px}.quick>button{font-size:14px}
+@media(max-width:650px){body,button,input,select,textarea{font-size:15px}.topHero{min-height:168px;margin:8px 8px 0;padding:13px 15px 20px}.sectionHero{height:220px;min-height:220px}.heroContent h1{font-size:27px}.heroContent p{font-size:14px}.heroBalance{width:158px}.heroBalance>span{font-size:12px}.heroBalance strong{font-size:20px}.heroBalance .heroTrend{font-size:11px}.mainContent{padding:19px 12px}.projectGrid{grid-template-columns:1fr 1fr;gap:10px}.projectCard{min-height:164px;padding:12px}.projectIcon{width:42px;height:42px}.projectMeta strong{font-size:17px}.projectMeta small{font-size:12px}.projectValue{font-size:14px;bottom:13px;left:40px}.projectIndex{font-size:11px}.projectArrow{top:11px}.sectionHeading h2{font-size:21px}.compact h2{font-size:19px}.categoryGrid{grid-template-columns:1fr;gap:10px}.categoryCard summary{min-height:60px;font-size:17px}.categoryCard>div{grid-template-columns:1fr 1fr;gap:7px;padding:10px}.categoryCard button{font-size:14px;min-height:44px}.houseBudget{grid-template-columns:1fr;gap:10px}.salaryCard{flex-direction:row;align-items:center;justify-content:space-between;padding:15px}.salaryCard strong{font-size:31px}.fixedBills{padding:15px}.billHeading{align-items:flex-start;flex-direction:column;gap:3px}.billRow{gap:8px;min-height:60px}.billRow strong{font-size:14px}.billRow b{font-size:14px}.billRow button{font-size:12px}.billIcon{width:31px;height:31px}.statsRow{gap:8px}.statCard small{font-size:12px}.statCard strong{font-size:19px}.activityName strong{font-size:14px}.activityName small{font-size:12px}.activityAmount{font-size:14px}.bottomNav button{font-size:12px}}
+
+/* Project tiles echo the supplied colorful, dimensional category-card reference. */
+.projectGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.projectCard{min-height:252px;padding:12px 15px 16px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:4px;text-align:center;color:#283b30;border:1px solid #e2e8df;isolation:isolate}
+.projectCard:before{inset:0 0 auto;height:6px;z-index:0;background:var(--project-accent);border-radius:18px 18px 0 0}
+.projectCard.sage{--project-accent:#b27a32;background:linear-gradient(180deg,#fbf3e2,#fff)}
+.projectCard.blue{--project-accent:#508d99;background:linear-gradient(180deg,#eaf4f4,#fff)}
+.projectCard.amber{--project-accent:#8a6aab;background:linear-gradient(180deg,#f3eef9,#fff)}
+.projectCard.rose{--project-accent:#b97084;background:linear-gradient(180deg,#f9eff1,#fff)}
+.projectArt{display:block;width:min(100%,170px);aspect-ratio:1;object-fit:contain;margin:5px auto 0;filter:drop-shadow(0 8px 8px #35443419);transition:transform .24s ease}
+.projectCard:hover .projectArt{transform:translateY(-3px) scale(1.025)}
+.projectMeta{display:flex;flex-direction:column;align-items:center;gap:2px;padding-top:0}
+.projectMeta strong{color:#2c3930;font-size:18px;line-height:1.3}
+.projectMeta small{color:#78877e;font-size:12px;line-height:1.4}
+.projectValue{position:static;margin-top:5px;color:#327454;font-size:17px;font-weight:800;white-space:nowrap}
+.projectValue small{display:block;color:#839088;font-size:11px;font-weight:500}
+.projectArrow{position:absolute;top:13px;left:14px;color:#70877a}
+.projectIndex,.projectIcon,.projectImage{display:none}
+.mainContent>.sidePanel{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:25px}
+.bottomSummary{margin-top:20px}
+.bottomSummary .statsRow{margin-bottom:0}
+.customerPanel{margin-top:22px;padding:19px;border:1px solid #e3e9e1;border-radius:20px;background:#fff;box-shadow:0 5px 22px #25392e07}
+.customerHeading{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.customerHeading h3{margin:2px 0;font-size:21px;color:#283a30}
+.customerHeading small{color:#829087;font-size:12px}
+.customerAdd,.customerSave{display:inline-flex;align-items:center;justify-content:center;gap:7px;padding:10px 15px;border:0;border-radius:12px;color:#fff;background:#217451;font-weight:800;font-size:14px;white-space:nowrap}
+.customerForm{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px;padding:15px;border-radius:15px;background:#f5f8f3;border:1px solid #e7eee4}
+.customerForm label{display:grid;gap:6px;color:#4e6456;font-size:13px;font-weight:700}
+.customerForm input{width:100%;min-height:44px;border:1px solid #dfe7dc;border-radius:11px;background:#fff;padding:10px 12px;color:#253a2f;font-size:15px;outline:none}
+.customerForm input:focus{border-color:#6b9b79;box-shadow:0 0 0 3px #6b9b791e}
+.customerFormActions{grid-column:1/-1;display:flex;gap:8px;align-items:center}
+.customerCancel,.customerAction{display:inline-flex;align-items:center;justify-content:center;border:1px solid #e2e9df;border-radius:10px;background:#fff;color:#65756a;min-height:40px;padding:8px 14px}
+.customerSave{min-height:40px}
+.customerError{grid-column:1/-1;color:#a33d32;font-size:13px;margin:0}
+.customerEmpty{display:flex;align-items:center;gap:10px;margin:14px 0 0;padding:14px;border-radius:13px;color:#738278;background:#f6f8f5;font-size:13px}
+.customerEmpty span{width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:11px;background:#e9f1e5;color:#347450}
+.customerEmpty p{margin:0}
+.customerList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:14px}
+.customerRow{display:flex;align-items:center;gap:10px;min-width:0;padding:12px;border:1px solid #e8ede6;border-radius:14px;background:#fbfcfa}
+.customerAvatar{width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:12px;background:#e9f1e5;color:#347450}
+.customerInfo{flex:1;min-width:0;display:grid;gap:3px}
+.customerInfo strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15px;color:#334439}
+.customerInfo a{display:flex;align-items:center;justify-content:flex-end;gap:5px;width:max-content;max-width:100%;color:#286d50;font-size:14px;text-decoration:none;font-weight:700}
+.customerInfo a:hover{text-decoration:underline}
+.customerAction{min-height:34px;width:34px;padding:6px;border:0;background:#f1f4f0}
+.customerAction.danger{color:#af6058}
+@media(max-width:650px){
+ .projectGrid{gap:10px}
+ .projectCard{min-height:210px;padding:12px 8px 14px;border-radius:17px}
+ .projectArt{width:min(100%,137px);margin-top:6px}
+ .projectMeta strong{font-size:16px}
+ .projectMeta small{font-size:10px;max-width:155px}
+ .projectValue{font-size:15px;margin-top:4px}
+ .projectValue small{font-size:10px}
+ .projectArrow{top:10px;left:10px}
+ .mainContent>.sidePanel{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:19px}
+ .customerPanel{margin-top:17px;padding:14px;border-radius:17px}
+ .customerHeading{align-items:flex-start}
+ .customerHeading h3{font-size:19px}
+ .customerHeading small{font-size:11px;display:block;max-width:205px;line-height:1.6}
+ .customerAdd{min-height:40px;padding:8px 10px;font-size:12px}
+ .customerForm{grid-template-columns:1fr;gap:7px;padding:12px}
+ .customerFormActions{grid-column:1}
+ .customerForm label{font-size:12px}
+ .customerForm input{min-height:43px;font-size:15px}
+ .customerList{grid-template-columns:1fr;gap:8px}
+ .customerRow{padding:10px}
+ .customerInfo strong{font-size:14px}
+}
+
+/* Clickable project subcategories use individual crops from the transparent icon atlas. */
+.houseBudget.houseSalaryOnly{grid-template-columns:1fr;margin-bottom:18px}
+.houseSalaryOnly .salaryCard{width:100%;min-height:104px;flex-direction:row;align-items:center;justify-content:space-between;padding:16px 20px}
+.categoryGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.categoryCard{position:relative;padding:0;border:1px solid #e1e8de;border-radius:18px;background:linear-gradient(180deg,#fbfcfa,#fff);box-shadow:0 5px 18px #263b2e09;overflow:hidden}
+.categoryCard summary{position:relative;min-height:190px;padding:13px 10px 15px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;list-style:none;cursor:pointer}
+.categoryCard summary::-webkit-details-marker{display:none}
+.categoryCard summary:after{content:"";position:absolute;inset:0 0 auto;height:5px;background:#739a68}
+.categoryIconArt{display:block;width:min(100%,135px);aspect-ratio:1;background-repeat:no-repeat;background-size:400% 400%;filter:drop-shadow(0 5px 6px #40513b20);transition:transform .2s ease}
+.categoryCard[open] .categoryIconArt{transform:scale(.9)}
+.categoryCard summary strong{font-size:17px;line-height:1.3;color:#2e4838}
+.categoryChevron{position:absolute;left:12px;top:13px;color:#53785d;transition:transform .18s}
+.categoryCard[open] .categoryChevron{transform:rotate(180deg)}
+.categoryCard[open] summary{min-height:154px;border-bottom:1px solid #ebefea}
+.categoryItems{display:grid;grid-template-columns:1fr;gap:7px;padding:11px}
+.categoryCard .categoryItems>button{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:43px;padding:9px 11px;border:1px solid #e7ece5;border-radius:11px;background:#fafcf9;color:#46574b;text-align:right;font-size:14px}
+.categoryCard .categoryItems>button:hover{border-color:#b4cfaf;background:#f1f7ed}
+.categoryCard .fixedBillItem{display:flex;align-items:center;gap:8px;min-height:53px;padding:7px 8px;border:1px solid #e8ede7;border-radius:12px;background:#fff}
+.fixedBillItem .billIcon{width:31px;height:31px;flex:none}
+.fixedBillItem strong{flex:1;font-size:13px}
+.fixedBillItem b{font-size:13px;white-space:nowrap;color:#354b3b}
+.fixedBillItem b small{font-size:10px;color:#758278}
+.fixedBillItem button{display:inline-flex;align-items:center;justify-content:center;width:40px;min-width:40px;min-height:38px;padding:6px;border:0;border-radius:11px;background:#eaf3e7;color:#286244;font-weight:800}.fixedBillItem button:hover{background:#dcebd8;color:#14573e}.fixedBillItem button:focus-visible{outline:3px solid #6ba579;outline-offset:2px}
+@media(max-width:650px){
+ .houseSalaryOnly .salaryCard{min-height:92px;padding:13px}
+ .categoryGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .categoryCard{border-radius:16px}
+ .categoryCard summary{min-height:166px;padding:12px 7px 13px}
+ .categoryIconArt{width:min(100%,116px)}
+ .categoryCard summary strong{font-size:14px}
+ .categoryCard[open] summary{min-height:137px}
+ .categoryItems{padding:8px;gap:6px}
+ .categoryCard .categoryItems>button{min-height:41px;padding:8px;font-size:12px}
+ .categoryCard .fixedBillItem{gap:5px;padding:6px}
+ .fixedBillItem .billIcon{width:27px;height:27px}
+ .fixedBillItem strong{font-size:11px}
+ .fixedBillItem b{font-size:11px}
+ .fixedBillItem button{min-height:32px;padding:5px 7px;font-size:10px}
+}
+
+/* Richer, project-aware icon tiles: no plain white icon wells. */
+.categoryCard{--group-tint:#eff5e9;--art-bg:#dcebd0;--group-accent:#4e8a58;background:linear-gradient(145deg,var(--group-tint),#fff 92%);border-color:color-mix(in srgb,var(--group-accent) 22%,white);box-shadow:0 8px 22px color-mix(in srgb,var(--group-accent) 12%,transparent)}
+.categoryCard:nth-child(4n+1){--group-tint:#edf4de;--art-bg:#cfe5b8;--group-accent:#598b3f}
+.categoryCard:nth-child(4n+2){--group-tint:#e6f3ef;--art-bg:#c8e7dc;--group-accent:#338574}
+.categoryCard:nth-child(4n+3){--group-tint:#fff1dc;--art-bg:#f8dfb5;--group-accent:#bb8240}
+.categoryCard:nth-child(4n){--group-tint:#f0eafa;--art-bg:#dfd0ee;--group-accent:#8568a8}
+.categoryCard summary:after{background:linear-gradient(90deg,var(--group-accent),color-mix(in srgb,var(--group-accent) 25%,#fff))}
+.categoryIconArt{padding:5px;border:1px solid color-mix(in srgb,var(--group-accent) 25%,white);border-radius:34%;background-color:var(--art-bg);box-shadow:inset 0 1px 9px #ffffff8c,0 6px 13px color-mix(in srgb,var(--group-accent) 17%,transparent)}
+.categoryCard summary strong{color:color-mix(in srgb,var(--group-accent) 65%,#28372d)}
+.categoryChevron{color:var(--group-accent)}
+.categoryCard[open] summary{background:linear-gradient(180deg,var(--group-tint),#ffffffa8)}
+.categoryItems{background:color-mix(in srgb,var(--group-tint) 64%,white)}
+.categoryCard .categoryItems>button,.categoryCard .fixedBillItem{border-color:color-mix(in srgb,var(--group-accent) 18%,white);background:color-mix(in srgb,var(--group-tint) 55%,white)}
+.categoryCard .categoryItems>button:hover{border-color:var(--group-accent);background:color-mix(in srgb,var(--group-tint) 80%,white)}
+.fixedBillItem .billIcon{background:color-mix(in srgb,var(--group-accent) 16%,white);color:var(--group-accent)}
+.fixedBillItem button{background:color-mix(in srgb,var(--group-accent) 15%,white);color:color-mix(in srgb,var(--group-accent) 72%,#27382b)}
+
+/* A clearly visible, accessible red delete action in the transaction ledger. */
+.deleteEntry.deleteEntryAction{display:inline-flex;align-items:center;justify-content:center;gap:4px;flex:none;padding:8px 10px;border:1px solid #f1cbc6;border-radius:10px;background:#fff0ee;color:#b42318;font-size:12px;font-weight:800;white-space:nowrap}
+.deleteEntry.deleteEntryAction:hover{border-color:#d88a80;background:#fde2de;color:#8f1d15}
+.deleteEntry.deleteEntryAction:disabled{opacity:.55;cursor:wait}
+
+/* Project-first layout: meaningful group and per-entry iconography. */
+.categoryIconArt{display:grid;place-items:center;width:76px;height:76px;aspect-ratio:auto;padding:0;border:1px solid color-mix(in srgb,var(--group-accent) 28%,white);border-radius:25px;background:linear-gradient(145deg,color-mix(in srgb,var(--group-accent) 24%,white),#fff);color:var(--group-accent);box-shadow:inset 0 1px 8px #ffffffa8,0 6px 13px color-mix(in srgb,var(--group-accent) 16%,transparent)}
+.categoryIconArt svg{width:38px;height:38px;filter:none}
+.categoryCard summary{min-height:142px;gap:9px}
+.categoryCard[open] summary{min-height:122px}
+.categoryCard .categoryItems>button{justify-content:flex-start;gap:9px;text-align:right}
+.categoryCard .categoryItems>button>svg:last-child{margin-right:auto;flex:none}
+.itemIcon{width:32px;height:32px;flex:none;display:grid;place-items:center;border-radius:10px;background:color-mix(in srgb,var(--group-accent) 13%,white);color:var(--group-accent)}
+.itemLabel{flex:1;min-width:0;line-height:1.5}
+.dashboardShortcut{width:40px;height:40px;display:grid;place-items:center;border:1px solid #dfe8dc;border-radius:12px;background:#fff;color:#286c4f}
+.dashboardShortcut:hover{background:#edf5e9;border-color:#b7cfb2}
+.historyDisclosure{margin-top:20px;border:1px solid #e1e8de;border-radius:16px;background:#fff;overflow:hidden}
+.historyDisclosure>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;color:#3d694c;font-weight:800}
+.historyDisclosure>summary::-webkit-details-marker{display:none}
+.historyDisclosure>summary svg:last-child{margin-right:auto;transition:transform .2s}
+.historyDisclosure[open]>summary svg:last-child{transform:rotate(180deg)}
+.historyPanel{padding:0 14px 14px}
+.historyTools{display:flex;justify-content:flex-end;padding:4px 0 12px}
+.projectCountCard{display:flex;align-items:center;gap:10px;margin:10px 0 14px;padding:12px 15px;border:1px solid #dce8d8;border-radius:14px;background:#f2f7ec;color:#417b50}
+.projectCountCard span{flex:1;font-size:14px;color:#485c4b}
+.projectCountCard strong{font-size:21px}
+.projectCountCard.poultryCount{border-color:#f0e3d2;background:#fff6eb;color:#a87335}
+@media(max-width:650px){
+ .categoryGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .categoryCard summary,.categoryCard[open] summary{min-height:117px;padding:10px 7px;gap:7px}
+ .categoryIconArt{width:54px;height:54px;border-radius:18px}
+ .categoryIconArt svg{width:28px;height:28px}
+ .categoryCard summary strong{font-size:13px;line-height:1.4}
+ .categoryChevron{left:8px;top:8px;width:17px;height:17px}
+ .categoryCard .categoryItems>button{min-height:45px;padding:7px 8px;font-size:12px}
+ .itemIcon{width:29px;height:29px;border-radius:9px}
+ .historyDisclosure{margin-top:16px}
+ .historyDisclosure>summary{padding:12px;font-size:14px}
+ .historyPanel{padding:0 9px 10px}
+ .historyTools .searchBox{width:100%;height:40px}
+ .projectCountCard{gap:8px;padding:10px 11px}
+ .projectCountCard span{font-size:12px}
+ .projectCountCard strong{font-size:19px}
+ .houseSalaryOnly .salaryCard{gap:10px;flex-wrap:wrap}
+ .fixedBillItem{display:grid!important;grid-template-columns:28px minmax(48px,1fr) auto 40px;align-items:center;gap:5px!important;width:100%;min-width:0;padding:7px!important}
+ .fixedBillItem .billIcon{grid-column:1;grid-row:1;width:27px!important;height:27px!important}
+ .fixedBillItem strong{grid-column:2;grid-row:1;min-width:0;overflow-wrap:anywhere;font-size:11px!important;line-height:1.35}
+ .fixedBillItem b{grid-column:3;grid-row:1;white-space:nowrap;font-size:11px!important}
+ .fixedBillItem button{grid-column:4;grid-row:1;width:36px;min-width:36px;min-height:36px;padding:5px!important}
+ .bottomNav button{min-width:0;font-size:10px;padding-inline:1px}
+ .bottomNav button span{font-size:10px}
+}
+
+/* Month picker, collapsed summary/customer areas, and planned-project cards. */
+.datePill.periodPill{gap:8px;min-height:40px;padding:6px 12px;border:1px solid #ffffff38;border-radius:14px;background:#ffffff16;color:inherit}
+.periodPill input{max-width:155px;border:0;outline:0;background:transparent;color:inherit;font-size:15px;font-weight:700;color-scheme:light}
+.periodPill input::-webkit-calendar-picker-indicator{cursor:pointer;opacity:.85}
+.periodPill span{font-size:13px;font-weight:700}
+.topHero .heroTop{justify-content:flex-start}
+.sectionHero.future{background-image:linear-gradient(115deg,#294e3e,#668b56 58%,#b29a57)}
+.summaryDisclosure{margin-top:20px;border:1px solid #e1e8de;border-radius:16px;background:#fff;overflow:hidden}
+.summaryDisclosure>summary,.customerDisclosure>summary{list-style:none;display:flex;align-items:center;gap:10px;padding:14px 16px;cursor:pointer;color:#3d694c;font-weight:800}
+.summaryDisclosure>summary::-webkit-details-marker,.customerDisclosure>summary::-webkit-details-marker{display:none}
+.summaryDisclosure>summary svg:last-child,.customerDisclosure>summary svg:last-child{margin-right:auto;transition:transform .2s}
+.summaryDisclosure[open]>summary svg:last-child,.customerDisclosure[open]>summary svg:last-child{transform:rotate(180deg)}
+.summaryPanel{padding:8px 14px 14px}
+.summaryPanel .statsRow{margin:0}
+.customerDisclosure{margin-top:20px;border:1px solid #e1e8de;border-radius:16px;background:#fff;overflow:hidden}
+.customerDisclosure>.customerPanel{margin:0;border:0;box-shadow:none;border-radius:0}
+.futureIdeaItem{display:flex;align-items:center;gap:9px;min-height:44px;padding:6px;border:1px solid #e7ece5;border-radius:11px;background:#fff;font-weight:700}
+.futureIdeaNote{margin:0;padding:10px;color:#6d7b70;font-size:13px;line-height:1.7}
+.backupTextBtn{margin-top:14px;padding:9px 13px;border:1px solid #dce6d9;border-radius:11px;background:#fff;color:#3a704f;font-weight:700}
+.bottomNav button{font-weight:700}
+.categoryCard summary strong,.categoryCard .categoryItems>button,.fixedBillItem strong{font-weight:700}
+@media(max-width:650px){
+ .datePill.periodPill{gap:6px;min-height:36px;padding:5px 9px}
+ .periodPill input{max-width:122px;font-size:13px}
+ .periodPill span{font-size:11px}
+ .heroTop{justify-content:flex-start!important}
+ .bottomNav{justify-content:space-between;padding-inline:3px}
+ .bottomNav button{flex:1;min-width:0}
+ .bottomNav button span{font-size:9px;letter-spacing:-.2px}
+ .summaryDisclosure>summary,.customerDisclosure>summary{padding:12px;font-size:14px}
+ .summaryPanel{padding:8px}
+ .summaryPanel .statsRow{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .futureGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(max-width:390px){.datePill.periodPill{display:flex!important;max-width:100%}.periodPill input{max-width:102px!important}}
+
+
+/* Fixed household bills as tappable payment tiles instead of a vertical list. */
+.fixedExpenses{grid-column:1/-1}
+.fixedExpenses .categoryItems{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px;padding:12px}
+.fixedExpenses .fixedBillItem{display:grid!important;grid-template-columns:34px minmax(0,1fr);grid-template-rows:minmax(34px,auto) auto;align-items:center;gap:7px 9px!important;min-height:88px;padding:11px!important;border:1px solid #e5ebe1;border-radius:14px;background:#fff;box-shadow:0 3px 10px #20382908}
+.fixedExpenses .fixedBillItem .billIcon{grid-column:1;grid-row:1;width:32px!important;height:32px!important}
+.fixedExpenses .fixedBillItem strong{grid-column:2;grid-row:1;min-width:0;font-size:13px!important;line-height:1.4;overflow-wrap:anywhere}
+.fixedExpenses .fixedBillItem b{grid-column:1;grid-row:2;font-size:12px!important;white-space:nowrap}
+.fixedExpenses .fixedBillItem button{grid-column:2;grid-row:2;justify-self:end;width:38px;min-width:38px;min-height:36px}
+@media(max-width:360px){.fixedExpenses .categoryItems{gap:7px;padding:9px}.fixedExpenses .fixedBillItem{grid-template-columns:28px minmax(0,1fr);gap:6px!important;padding:8px!important}.fixedExpenses .fixedBillItem strong{font-size:12px!important}.fixedExpenses .fixedBillItem b{font-size:11px!important}.fixedExpenses .fixedBillItem button{width:34px;min-width:34px;min-height:34px}}
+
+
+/* Monthly household balance, refreshed from the selected-month ledger. */
+.homeRemainderCard{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 22px;padding:14px 18px;border:1px solid #dbe9d8;border-radius:16px;background:linear-gradient(110deg,#edf6e8,#f9fbf6);color:#276246}
+.homeRemainderCard>div:first-child{display:grid;gap:2px}.homeRemainderCard .eyebrow{color:#5f8068}.homeRemainderCard strong{font-size:25px;line-height:1.25}.homeRemainderCard strong small{font-size:13px}
+.homeRemainderMeta{display:flex;flex-direction:column;gap:2px;text-align:left;color:#65776a;font-size:12px}
+.homeRemainderCard.overBudget{border-color:#ebc4bd;background:#fff1ef;color:#a74437}.homeRemainderCard.overBudget .eyebrow,.homeRemainderCard.overBudget .homeRemainderMeta{color:#a15a50}
+@media(max-width:650px){.homeRemainderCard{margin-bottom:17px;padding:12px 14px}.homeRemainderCard strong{font-size:22px}.homeRemainderMeta{font-size:11px}}
+
+
+/* Saved category-management controls and clear paid state. */
+.fixedBillItem.isPaid{border-color:#b8d9be!important;background:#edf8ef!important;color:#236a3d}
+.fixedBillItem.isPaid .billIcon{background:#d9efdc!important;color:#267446!important}
+.paidBadge{grid-column:2;grid-row:2;justify-self:end;width:38px;height:36px;display:grid;place-items:center;border-radius:11px;background:#d8f0dd;color:#16803c}
+.addCustomCategory,.addSetting{display:flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:8px 12px;border:1px dashed #92b49a;border-radius:11px;background:#f4faf2;color:#286c47;font-weight:800}
+.addCustomCategory{grid-column:1/-1;width:100%}.preferenceModal{max-height:min(92dvh,820px)}.settingsSection{margin:12px 0;padding:13px;border:1px solid #e3e9e0;border-radius:14px;background:#fff}.settingsSection h3{margin:0 0 7px;font-size:16px;color:#315c40}.settingsSection p{margin:0 0 9px;color:#748078;font-size:12px}.billEditRow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(95px,.8fr) 40px;align-items:end;gap:7px;margin:8px 0}.billEditRow label{display:grid;gap:4px;font-size:11px;font-weight:700;color:#536458}.billEditRow input,.customEditRow input{width:100%;min-height:40px;border:1px solid #e1e7df;border-radius:10px;padding:8px;background:#fff;color:#25352c;font-size:14px}.customEditRow{display:grid;grid-template-columns:1fr 40px;gap:7px;margin:7px 0}.removeSetting{width:38px;height:38px;border:0;border-radius:10px;background:#fff0ee;color:#a83d32;display:grid;place-items:center}.settingsSection .addSetting{width:100%;margin-top:8px}
+.projectHeadingActions{display:flex;align-items:center;gap:7px}
+
+
+/* Refined section headers: smaller imagery, less empty space, darker project icons. */
+.topHero.sectionHero{height:188px;min-height:188px;padding-top:14px;padding-bottom:16px;background-position:center 38%;background-size:cover}
+.sectionHero .heroContent{margin-top:12px}
+.sectionHero .heroContent h1{margin-top:2px}
+.topHero .heroTop{justify-content:flex-start!important;direction:ltr}
+.datePill.periodPill{direction:rtl}
+.sectionActionsRow{display:flex;justify-content:flex-start;margin:-5px 0 8px}
+.manageItemsBtn{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border:1px solid #d7e2d7;border-radius:10px;background:#f8fbf6;color:#315f43;font-weight:700;font-size:12px}
+.categoryCard:nth-child(4n+1){--group-accent:#426d32}.categoryCard:nth-child(4n+2){--group-accent:#24695d}.categoryCard:nth-child(4n+3){--group-accent:#925e28}.categoryCard:nth-child(4n){--group-accent:#694b86}
+.bottomNav button{color:#59685d}.bottomNav button.active{color:#155c39}.categoryCard summary strong{color:color-mix(in srgb,var(--group-accent) 78%,#17251d)}
+@media(max-width:650px){.topHero.sectionHero{height:148px;min-height:148px;margin:8px 8px 0;padding:9px 15px 12px}.sectionHero .heroTop{height:35px}.sectionHero .heroContent{margin-top:6px}.sectionActionsRow{margin:0 0 7px}.manageItemsBtn{padding:6px 9px;font-size:11px}.categoryGrid{margin-top:0}}
+@media(max-width:390px){.topHero.sectionHero{height:142px;min-height:142px}.sectionHero .heroContent h1{font-size:23px}}
+
+.backupDisclosure{margin:14px auto;max-width:1120px;border:1px solid #e0e8df;border-radius:15px;background:#fff;overflow:hidden}.backupDisclosure>summary{display:flex;align-items:center;gap:9px;padding:13px 15px;cursor:pointer;color:#315f43;font-weight:750;list-style:none}.backupDisclosure>summary::-webkit-details-marker{display:none}.backupDisclosure>summary svg:last-child{margin-right:auto}.backupPanel{padding:2px 15px 14px;color:#647269;font-size:13px}.backupPanel p{margin:2px 0 10px}.backupList{display:grid;gap:7px}.backupItem{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 10px;border-radius:10px;background:#f6f9f5}.backupItem>span{display:flex;flex-direction:column;gap:2px}.backupItem small{font-size:11px;color:#77847a}.backupItem button{display:flex;align-items:center;gap:6px;border:0;border-radius:9px;padding:7px 10px;background:#e4efe4;color:#315f43;font-weight:700}
+@media(max-width:650px){.backupDisclosure{margin:11px 9px}.backupPanel{font-size:12px}}
+
+.backupActions{display:flex;gap:6px}.backupItem .restoreBackupBtn{background:#fff2e8;color:#895224}
+.backupPanel .createBackupBtn{display:inline-flex;align-items:center;border:0;border-radius:9px;margin:2px 0 11px;padding:8px 11px;background:#315f43;color:white;font-weight:700}.backupPanel .createBackupBtn:disabled{opacity:.65}
+
+@media(max-width:390px){.topHero .datePill.periodPill{display:flex}}
+
+
+/* Keep household income and remaining balance in one distinct, icon-led row. */
+.homeBudgetSummary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 20px;direction:rtl}
+.homeBudgetSummary .houseBudget{display:block;min-width:0;margin:0}
+.homeBudgetSummary .salaryCard,.homeBudgetSummary .homeRemainderCard{height:100%;min-height:118px;padding:13px 14px;border:1px solid #dce9d6;border-radius:17px;box-shadow:0 4px 14px #23432d08}
+.homeBudgetSummary .salaryCard{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:8px;background:linear-gradient(145deg,#edf6e8,#fbfdf9)}
+.homeBudgetMetric{display:flex;align-items:center;gap:10px;min-width:0}
+.homeMetricIcon{width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:12px}
+.incomeMetricIcon{background:#dff0df;color:#28764a}
+.remainingMetricIcon{background:#e2edf8;color:#416e96}
+.homeBudgetSummary .salaryCard .eyebrow,.homeBudgetSummary .homeRemainderCard .eyebrow{font-size:12px;letter-spacing:0;line-height:1.45;color:#587263}
+.homeBudgetSummary .salaryCard strong,.homeBudgetSummary .homeRemainderCard strong{display:block;margin-top:2px;font-size:24px;line-height:1.25;color:#276246;white-space:nowrap}
+.homeBudgetSummary .salaryCard strong small,.homeBudgetSummary .homeRemainderCard strong small{font-size:12px}
+.homeBudgetSummary .salaryCard button{display:inline-flex;align-items:center;align-self:flex-start;justify-content:center;gap:7px;min-height:34px;padding:5px 9px;border:1px solid #c8dfcb;border-radius:9px;background:#fff;color:#286747;font-size:12px;font-weight:800;box-shadow:0 2px 7px #2452320a}
+.incomeActionIcon{width:29px;height:23px;display:grid;place-items:center;border-radius:6px;background:#e4f2e4;color:#28764a}
+.homeBudgetSummary .homeRemainderCard{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:7px;margin:0;background:linear-gradient(145deg,#edf4fa,#fbfcfd);border-color:#d7e5f0;color:#326181}
+.homeBudgetSummary .homeRemainderCard .eyebrow{color:#55748a}
+.homeBudgetSummary .homeRemainderCard strong{color:#326181}
+.homeBudgetSummary .homeRemainderMeta{flex-direction:row;justify-content:space-between;gap:4px 8px;text-align:right;flex-wrap:wrap;font-size:10px}
+.homeBudgetSummary .homeRemainderCard.overBudget{background:linear-gradient(145deg,#fff0ed,#fffafa);border-color:#ebc4bd}
+@media(max-width:650px){
+ .homeBudgetSummary{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:16px}
+ .homeBudgetSummary .salaryCard,.homeBudgetSummary .homeRemainderCard{min-height:126px;padding:10px 9px;border-radius:14px}
+ .homeBudgetMetric{gap:7px;align-items:flex-start}
+ .homeMetricIcon{width:31px;height:31px;border-radius:10px}
+ .homeMetricIcon svg{width:17px;height:17px}
+ .homeBudgetSummary .salaryCard .eyebrow,.homeBudgetSummary .homeRemainderCard .eyebrow{font-size:10px}
+ .homeBudgetSummary .salaryCard strong,.homeBudgetSummary .homeRemainderCard strong{font-size:20px}
+ .homeBudgetSummary .salaryCard button{min-height:31px;padding:4px 7px;font-size:10px}
+ .incomeActionIcon{width:26px;height:21px}
+ .homeBudgetSummary .homeRemainderMeta{font-size:9px;line-height:1.45}
+ .bottomNav button{gap:2px}
+ .bottomNav button .bottomNavIcon{width:25px;height:25px;flex:none}
+ .bottomNav button.active .bottomNavIcon{width:24px;height:24px;padding:4px}
+ .bottomNav button span{font-size:9px;letter-spacing:-.25px}
+}
+@media(max-width:360px){.homeBudgetSummary{gap:6px}.homeBudgetSummary .salaryCard,.homeBudgetSummary .homeRemainderCard{padding:8px 7px}.homeMetricIcon{width:28px;height:28px}.homeBudgetSummary .salaryCard strong,.homeBudgetSummary .homeRemainderCard strong{font-size:18px}.homeBudgetSummary .homeRemainderMeta{font-size:8px}.bottomNav button .bottomNavIcon{width:23px;height:23px}}
+
+/* Clear quantity-led livestock position on desktop and narrow phones. */
+.projectCountCard.livestockSummary{align-items:flex-start;min-height:88px}
+.projectCountCard.livestockSummary>span{display:grid;gap:3px}
+.projectCountCard.livestockSummary>span b{font-size:14px;color:#344f39}
+.projectCountCard.livestockSummary>span small{font-size:11px;line-height:1.5;color:#526357}
+.projectCountCard.livestockSummary>strong{white-space:nowrap;text-align:left}
+.projectCountCard.livestockSummary>strong small{font-size:11px;font-weight:600}
+@media(max-width:650px){.projectCountCard.livestockSummary{gap:7px;padding:10px}.projectCountCard.livestockSummary>span b{font-size:12px}.projectCountCard.livestockSummary>span small{font-size:10px}.projectCountCard.livestockSummary>strong{font-size:16px}}
+
+
+/* One consolidated poultry overview, manual stock settings, sales and receivables. */
+.poultryManagerCard{margin:0 0 14px;padding:14px;border:1px solid #e2e9de;border-radius:17px;background:linear-gradient(160deg,#fff,#fbfdf9);box-shadow:0 5px 18px #29482c0a;direction:rtl}
+.poultryManagerHeading{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.poultryManagerIcon{width:42px;height:42px;display:grid;place-items:center;flex:none;border-radius:13px;background:#f8e6e8;color:#8d4653}
+.poultryManagerHeading h2{margin:0;color:#344c39;font-size:17px;font-weight:850}
+.poultryManagerHeading p{margin:3px 0 0;color:#778279;font-size:11px;line-height:1.45}
+.poultryStats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.poultryStat{display:flex;min-width:0;min-height:112px;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:9px 5px;border:1px solid #e6ece3;border-radius:13px;background:#fff;text-align:center}
+.poultryStat>span{display:flex;align-items:center;justify-content:center;gap:5px;color:#607366;font-size:11px;font-weight:750;white-space:nowrap}
+.poultryStat>span svg{color:#68866e}
+.poultryStat>strong{color:#263d2e;font-size:19px;line-height:1.25;white-space:nowrap}
+.poultryStat>strong small{font-size:11px;font-weight:650}
+.poultryStat>button{display:inline-flex;align-items:center;gap:4px;padding:4px 7px;border:0;border-radius:8px;background:#eef5ed;color:#326344;font-size:10px;font-weight:800}
+.poultryStatHint{color:#89948b;font-size:9px;line-height:1.3}
+.poultryInlineEditor{display:grid;grid-template-columns:minmax(110px,1fr) auto;align-items:end;gap:8px;margin:0 0 11px;padding:10px;border:1px solid #dae8d8;border-radius:12px;background:#f7fbf5}
+.poultryInlineEditor label,.poultrySaleFields label,.poultrySettlementForm label{display:grid;gap:5px;color:#54665a;font-size:11px;font-weight:750}
+.poultryInlineEditor input,.poultrySaleFields input,.poultrySettlementForm input{width:100%;min-width:0;min-height:40px;padding:8px 10px;border:1px solid #dfe7dd;border-radius:9px;background:#fff;color:#23372a;font-size:14px}
+.poultryInlineEditor>button,.poultrySettlementForm>button{display:inline-flex;min-height:40px;align-items:center;justify-content:center;gap:5px;padding:7px 10px;border:0;border-radius:9px;background:#356849;color:#fff;font-size:11px;font-weight:800;white-space:nowrap}
+.poultryInlineEditor>small{grid-column:1/-1;color:#7a887d;font-size:10px}
+.poultrySaleForm{padding:12px;border:1px solid #eadfe0;border-radius:14px;background:#fffafb}
+.poultrySaleForm h3{display:flex;align-items:center;gap:7px;margin:0 0 9px;color:#744651;font-size:14px}
+.poultrySaleFields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.poultrySaleFields label>span{display:flex;align-items:center;gap:5px}
+.poultrySaleFields input{font-size:13px}
+.poultryPaidChoice{display:flex;align-items:center;gap:8px;margin-top:9px;padding:8px 9px;border-radius:9px;background:#f7f4eb;color:#615a43;font-size:11px;font-weight:750}
+.poultryPaidChoice input{width:17px;height:17px;accent-color:#356849}
+.poultrySaleTotal{margin:9px 0;color:#657166;font-size:12px}
+.poultrySaleTotal strong{color:#315f43;font-size:15px}
+.poultrySubmitSale{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 13px;border:0;border-radius:10px;background:#85505b;color:white;font-size:12px;font-weight:850}
+.poultrySubmitSale:disabled,.poultryInlineEditor button:disabled,.poultrySettlementForm button:disabled{opacity:.55}
+.poultryCredits{margin-top:11px;border:1px solid #eadfcd;border-radius:12px;background:#fffdf9;overflow:hidden}
+.poultryCredits>summary{display:flex;align-items:center;gap:8px;padding:10px 11px;cursor:pointer;list-style:none;color:#765d37;font-size:12px;font-weight:850}
+.poultryCredits>summary::-webkit-details-marker{display:none}
+.poultryCredits>summary span{display:flex;align-items:center;gap:7px}.poultryCredits>summary>b{min-width:22px;padding:2px 6px;border-radius:10px;background:#f4ead8;text-align:center;font-size:10px}
+.poultryCredits>summary>svg:last-child{margin-right:auto}
+.poultryNoCredits{margin:0;padding:0 12px 11px;color:#7f887f;font-size:11px}
+.poultryCreditList{display:grid;gap:7px;padding:0 9px 9px}
+.poultryCreditItem{display:grid;grid-template-columns:minmax(100px,1fr) auto;align-items:center;gap:7px 9px;padding:9px;border:1px solid #eee8dc;border-radius:10px;background:#fff}
+.poultryCreditIdentity{display:grid;grid-template-columns:18px 1fr;align-items:center;gap:2px 6px;color:#465849}
+.poultryCreditIdentity>svg{grid-row:span 2;color:#8b704b}.poultryCreditIdentity strong{font-size:12px}.poultryCreditIdentity small{display:flex;align-items:center;gap:4px;color:#7c867d;font-size:10px}
+.poultryCreditDetails{display:grid;gap:3px;text-align:left;color:#778178;font-size:10px}.poultryCreditDetails span{display:flex;justify-content:flex-end;gap:4px}.poultryCreditDetails b{color:#485b4b;font-size:11px}
+.poultryCollectButton{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:5px;min-height:32px;border:1px solid #eadfcd;border-radius:8px;background:#fbf5ea;color:#75572c;font-size:11px;font-weight:800}
+.poultrySettlementForm{grid-column:1/-1;display:grid;grid-template-columns:minmax(80px,1fr) auto auto;align-items:end;gap:6px}
+.poultrySettlementForm>button[type=button]{border:1px solid #e3e8e1;background:#fff;color:#566357}
+.poultryManagerError{margin:9px 0 0;padding:8px 10px;border-radius:9px;background:#fff0ed;color:#a34538;font-size:11px;font-weight:700}
+@media(max-width:650px){
+ .poultryManagerCard{margin-bottom:11px;padding:10px;border-radius:14px}
+ .poultryManagerHeading{gap:8px;margin-bottom:9px}.poultryManagerIcon{width:36px;height:36px;border-radius:11px}.poultryManagerHeading h2{font-size:15px}.poultryManagerHeading p{font-size:10px}
+ .poultryStats{gap:5px;margin-bottom:9px}.poultryStat{min-height:99px;padding:7px 3px;border-radius:11px;gap:4px}.poultryStat>span{gap:3px;font-size:9px}.poultryStat>span svg{width:14px;height:14px}.poultryStat>strong{font-size:16px}.poultryStat>strong small{font-size:9px}.poultryStat>button{gap:3px;padding:4px 5px;font-size:9px}.poultryStat>button svg{width:12px;height:12px}
+ .poultrySaleForm{padding:9px}.poultrySaleFields{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.poultrySaleFields label{font-size:10px}.poultrySaleFields input{min-height:38px;padding:7px 8px;font-size:12px}.poultrySaleFields label:nth-child(3){grid-column:1/-1}
+ .poultryCreditItem{grid-template-columns:minmax(0,1fr);gap:6px}.poultryCreditDetails{text-align:right}.poultryCreditDetails span{justify-content:flex-start}.poultrySettlementForm{grid-template-columns:minmax(0,1fr) auto auto}
+}
+@media(max-width:360px){.poultryStat>span{font-size:8px}.poultryStat>strong{font-size:14px}.poultryStat>button{font-size:8px}.poultrySettlementForm{grid-template-columns:1fr 1fr}.poultrySettlementForm label{grid-column:1/-1}}
+
+/* Poultry trading is kept in its own collapsible controls and transaction ledger. */
+.poultryDisclosureButton{width:100%;display:flex;align-items:center;gap:8px;min-height:44px;margin-top:9px;padding:9px 12px;border:1px solid #e6e9df;border-radius:11px;background:#fff;color:#536c57;font-weight:800;text-align:right}
+.poultryDisclosureButton span{flex:1}.poultryDisclosureButton[aria-expanded="true"]>svg:last-child{transform:rotate(180deg)}
+.saleDisclosureButton{border-color:#eadfe0;background:#fffafb;color:#744651}.purchaseDisclosureButton{border-color:#e0e9d8;background:#f8fbf5;color:#426b48}
+.poultryPurchaseForm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px;padding:12px;border:1px solid #e0e9d8;border-radius:13px;background:#fbfdf9}
+.poultryPurchaseForm label{display:grid;gap:5px;margin:0;color:#596a5b;font-size:12px;font-weight:700}.poultryPurchaseForm input{width:100%;min-height:40px;padding:8px;border:1px solid #dfe7dd;border-radius:9px;background:#fff;color:#23372a}
+.poultryPurchaseForm>small{grid-column:1/-1;color:#778579;font-size:11px}.poultrySubmitPurchase{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:39px;padding:7px 12px;border:0;border-radius:9px;background:#356849;color:#fff;font-weight:800}
+.poultryTransactions{margin-top:10px;border:1px solid #dfe8dd;border-radius:12px;background:#fff;overflow:hidden}.poultryTransactions>summary{display:flex;align-items:center;gap:8px;padding:10px 12px;list-style:none;cursor:pointer;color:#3d694c;font-weight:800}.poultryTransactions>summary::-webkit-details-marker{display:none}.poultryTransactions>summary span{display:flex;align-items:center;gap:7px}.poultryTransactions>summary b{min-width:22px;padding:2px 6px;border-radius:10px;background:#edf4e9;text-align:center;font-size:11px}.poultryTransactions>summary>svg:last-child{margin-right:auto;transition:transform .2s}.poultryTransactions[open]>summary>svg:last-child{transform:rotate(180deg)}
+.poultryTransactionList{padding:0 10px 10px}.poultryTransaction{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 4px;border-top:1px solid #edf0eb}.poultryTransaction>span{display:grid;gap:2px}.poultryTransaction strong{font-size:13px;color:#435548}.poultryTransaction small{font-size:11px;color:#839087}.poultryTransaction>b{flex:none;color:#496c4d;font-size:13px}
+@media(max-width:650px){.poultryPurchaseForm{grid-template-columns:1fr 1fr;padding:9px;gap:6px}.poultryPurchaseForm label{font-size:10px}.poultryPurchaseForm input{min-height:38px;font-size:12px}.poultryPurchaseForm>small{font-size:10px}.poultrySubmitPurchase{font-size:12px}.poultryTransaction strong{font-size:12px}.poultryTransaction small{font-size:10px}.poultryTransaction>b{font-size:11px}}
+
+
+/* Larger, clearer poultry metrics with phone-friendly labels and breathing room. */
+.poultryStat{min-height:132px;padding:14px 10px;gap:8px;border-radius:16px;box-shadow:0 4px 12px #263d2e0a}
+.poultryStat>span{white-space:normal;font-size:14px;line-height:1.35}
+.poultryStat>span svg{width:19px;height:19px;flex:none}
+.poultryStat>strong{font-size:25px;line-height:1.3}
+.poultryStat>strong small{font-size:14px}
+.poultryStat>button{min-height:32px;padding:6px 9px;font-size:12px}
+.poultryStatHint{font-size:11px}
+.poultryCreditDetails{direction:rtl;text-align:right}
+.poultryCreditDetails span{justify-content:flex-start;flex-wrap:wrap;line-height:1.5}
+.poultryCreditDetails b{font-size:12px}
+.poultryTransaction{flex-wrap:wrap}
+.poultryDeleteButton{display:inline-flex;align-items:center;justify-content:center;gap:4px;flex:none;min-height:36px;padding:6px 9px;border:1px solid #f1cbc6;border-radius:9px;background:#fff0ee;color:#b42318;font-size:12px;font-weight:800;white-space:nowrap}
+.poultryDeleteButton:hover{border-color:#d88a80;background:#fde2de}
+.poultryDeleteButton:disabled{opacity:.55;cursor:wait}
+@media(max-width:650px){
+ .poultryStats{gap:7px}
+ .poultryStat{min-height:126px;padding:9px 5px;gap:6px}
+ .poultryStat>span{font-size:11px;white-space:normal}
+ .poultryStat>span svg{width:16px;height:16px}
+ .poultryStat>strong{font-size:20px;white-space:normal;overflow-wrap:anywhere}
+ .poultryStat>strong small{font-size:11px}
+ .poultryStat>button{gap:4px;padding:5px 6px;font-size:10px}
+ .poultryStatHint{font-size:9px}
+ .poultryTransaction{align-items:flex-start;gap:6px}
+ .poultryTransaction>span{flex:1;min-width:0}
+ .poultryTransaction>b{width:100%;order:2}
+ .poultryDeleteButton{order:3;min-height:34px}
+ .poultryCreditDetails{display:grid;grid-template-columns:1fr 1fr;gap:5px 8px}
+}
+@media(max-width:360px){.poultryStat>span{font-size:10px}.poultryStat>strong{font-size:18px}.poultryStat>button{font-size:9px}}
+
+/* Highlight the dedicated poultry workspace and keep loss records separate from expenses. */
+.poultryManagerCard{border:2px solid #c8d9c0;background:linear-gradient(145deg,#f4faf0 0%,#fff 42%,#fff9f6 100%);box-shadow:0 8px 24px #29482c12, inset 0 0 0 1px #fff}
+.poultryManagerHeading{padding-bottom:10px;border-bottom:1px solid #e5eee1}
+.poultryManagerIcon{background:#e4f1df;color:#356849}
+.poultryManagerCue{display:inline-flex;align-items:center;gap:4px;margin-right:auto;padding:6px 9px;border:1px solid #cddfc8;border-radius:999px;background:#edf6e9;color:#356849;font-size:11px;font-weight:850;white-space:nowrap}
+.poultryManagerCard button{cursor:pointer;transition:filter .15s,transform .15s}
+.poultryManagerCard button:hover{filter:brightness(.97);transform:translateY(-1px)}
+.deathDisclosureButton{border-color:#ead8d2;background:#fff8f5;color:#8a5147}
+.poultryDeathForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px;padding:12px;border:1px solid #ead8d2;border-radius:13px;background:#fffaf8}
+.poultryDeathForm label{display:grid;gap:5px;color:#73564d;font-size:12px;font-weight:750}
+.poultryDeathForm input{width:100%;min-height:40px;padding:8px 10px;border:1px solid #eadfd9;border-radius:9px;background:#fff;color:#342d2a;font-size:14px}
+.poultryDeathForm .poultryDeathNote,.poultryDeathForm>small{grid-column:1/-1}
+.poultryDeathForm>small{color:#82736e;font-size:11px}
+.poultrySubmitDeath{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 13px;border:0;border-radius:10px;background:#8a5147;color:#fff;font-size:12px;font-weight:850}
+.poultryLosses{margin-top:9px;border:1px solid #ead8d2;border-radius:12px;background:#fffdfc;overflow:hidden}
+.poultryLosses>summary{display:flex;align-items:center;gap:8px;padding:10px 12px;list-style:none;cursor:pointer;color:#83564d;font-weight:800}
+.poultryLosses>summary::-webkit-details-marker{display:none}.poultryLosses>summary span{display:flex;align-items:center;gap:7px}.poultryLosses>summary b{min-width:22px;padding:2px 6px;border-radius:10px;background:#f7e9e4;text-align:center;font-size:11px}.poultryLosses>summary>svg:last-child{margin-right:auto}
+.poultryLossList{padding:0 10px 8px}.poultryLossList article{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:9px 3px;border-top:1px solid #f1e8e4;font-size:12px}.poultryLossList article span{color:#7c817b}.poultryLossList article strong{color:#7a4b42}.poultryLossList article small{flex-basis:100%;color:#82736e}
+@media(max-width:650px){.poultryManagerCue{padding:5px 7px;font-size:10px}.poultryDeathForm{grid-template-columns:1fr 1fr;padding:9px;gap:7px}.poultryDeathForm label{font-size:10px}.poultryDeathForm input{min-height:38px;font-size:12px}.poultryDeathForm .poultryDeathNote{grid-column:1/-1}.poultryCreditIdentity strong{font-size:13px}.poultryCreditIdentity small{font-size:11px}.poultryCreditDetails{grid-template-columns:minmax(0,1fr);gap:4px}.poultryCreditDetails span{justify-content:space-between;gap:8px}.poultryCreditDetails b{font-size:13px}}
+
+
+
+
+/* Sheep management UI */
+/* One consolidated sheep overview, manual stock settings, sales and receivables. */
+.sheepManagerCard{margin:0 0 14px;padding:14px;border:1px solid #e2e9de;border-radius:17px;background:linear-gradient(160deg,#fff,#fbfdf9);box-shadow:0 5px 18px #29482c0a;direction:rtl}
+.sheepManagerHeading{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.sheepManagerIcon{width:38px;height:38px;display:grid;place-items:center;flex:none;border-radius:12px;background:#f8e6e8;color:#8d4653;transform:translateY(-2px)}
+.sheepManagerIcon svg{width:18px;height:18px}
+.sheepManagerHeading h2{margin:0;color:#344c39;font-size:17px;font-weight:850}
+.sheepManagerHeading p{margin:3px 0 0;color:#778279;font-size:11px;line-height:1.45}
+.sheepStats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 12px}
+.sheepStat{display:flex;min-width:0;min-height:112px;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:9px 5px;border:1px solid #e6ece3;border-radius:13px;background:#fff;text-align:center}
+.sheepStat>span{display:flex;align-items:center;justify-content:center;gap:5px;color:#607366;font-size:11px;font-weight:750;white-space:nowrap}
+.sheepStat>span svg{width:15px;height:15px;color:#68866e;transform:translateY(-1px)}
+.sheepStat>strong{color:#263d2e;font-size:19px;line-height:1.25;white-space:nowrap}
+.sheepStat>strong small{font-size:11px;font-weight:650}
+.sheepStat>button{display:inline-flex;align-items:center;gap:4px;padding:4px 7px;border:0;border-radius:8px;background:#eef5ed;color:#326344;font-size:10px;font-weight:800}
+.sheepStatHint{color:#89948b;font-size:9px;line-height:1.3}
+.sheepInlineEditor{display:grid;grid-template-columns:minmax(110px,1fr) auto;align-items:end;gap:8px;margin:0 0 11px;padding:10px;border:1px solid #dae8d8;border-radius:12px;background:#f7fbf5}
+.sheepInlineEditor label,.sheepSaleFields label,.sheepSettlementForm label{display:grid;gap:5px;color:#54665a;font-size:11px;font-weight:750}
+.sheepInlineEditor input,.sheepSaleFields input,.sheepSettlementForm input{width:100%;min-width:0;min-height:40px;padding:8px 10px;border:1px solid #dfe7dd;border-radius:9px;background:#fff;color:#23372a;font-size:14px}
+.sheepInlineEditor>button,.sheepSettlementForm>button{display:inline-flex;min-height:40px;align-items:center;justify-content:center;gap:5px;padding:7px 10px;border:0;border-radius:9px;background:#356849;color:#fff;font-size:11px;font-weight:800;white-space:nowrap}
+.sheepInlineEditor>small{grid-column:1/-1;color:#7a887d;font-size:10px}
+.sheepSaleForm{padding:12px;border:1px solid #eadfe0;border-radius:14px;background:#fffafb}
+.sheepSaleForm h3{display:flex;align-items:center;gap:7px;margin:0 0 9px;color:#744651;font-size:14px}
+.sheepSaleFields{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.sheepSaleFields label>span{display:flex;align-items:center;gap:5px}
+.sheepSaleFields input{font-size:13px}
+.sheepPaidChoice{display:flex;align-items:center;gap:8px;margin-top:9px;padding:8px 9px;border-radius:9px;background:#f7f4eb;color:#615a43;font-size:11px;font-weight:750}
+.sheepPaidChoice input{width:17px;height:17px;accent-color:#356849}
+.sheepSaleTotal{margin:9px 0;color:#657166;font-size:12px}
+.sheepSaleTotal strong{color:#315f43;font-size:15px}
+.sheepSubmitSale{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 13px;border:0;border-radius:10px;background:#85505b;color:white;font-size:12px;font-weight:850}
+.sheepSubmitSale:disabled,.sheepInlineEditor button:disabled,.sheepSettlementForm button:disabled{opacity:.55}
+.sheepCredits{margin-top:11px;border:1px solid #eadfcd;border-radius:12px;background:#fffdf9;overflow:hidden}
+.sheepCredits>summary{display:flex;align-items:center;gap:8px;padding:10px 11px;cursor:pointer;list-style:none;color:#765d37;font-size:12px;font-weight:850}
+.sheepCredits>summary::-webkit-details-marker{display:none}
+.sheepCredits>summary span{display:flex;align-items:center;gap:7px}.sheepCredits>summary>b{min-width:22px;padding:2px 6px;border-radius:10px;background:#f4ead8;text-align:center;font-size:10px}
+.sheepCredits>summary>svg:last-child{margin-right:auto}
+.sheepNoCredits{margin:0;padding:0 12px 11px;color:#7f887f;font-size:11px}
+.sheepCreditList{display:grid;gap:7px;padding:0 9px 9px}
+.sheepCreditItem{display:grid;grid-template-columns:minmax(100px,1fr) auto;align-items:center;gap:7px 9px;padding:9px;border:1px solid #eee8dc;border-radius:10px;background:#fff}
+.sheepCreditIdentity{display:grid;grid-template-columns:18px 1fr;align-items:center;gap:2px 6px;color:#465849}
+.sheepCreditIdentity>svg{grid-row:span 2;color:#8b704b}.sheepCreditIdentity strong{font-size:12px}.sheepCreditIdentity small{display:flex;align-items:center;gap:4px;color:#7c867d;font-size:10px}
+.sheepCreditDetails{display:grid;gap:3px;text-align:left;color:#778178;font-size:10px}.sheepCreditDetails span{display:flex;justify-content:flex-end;gap:4px}.sheepCreditDetails b{color:#485b4b;font-size:11px}
+.sheepCollectButton{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:5px;min-height:32px;border:1px solid #eadfcd;border-radius:8px;background:#fbf5ea;color:#75572c;font-size:11px;font-weight:800}
+.sheepSettlementForm{grid-column:1/-1;display:grid;grid-template-columns:minmax(80px,1fr) auto auto;align-items:end;gap:6px}
+.sheepSettlementForm>button[type=button]{border:1px solid #e3e8e1;background:#fff;color:#566357}
+.sheepManagerError{margin:9px 0 0;padding:8px 10px;border-radius:9px;background:#fff0ed;color:#a34538;font-size:11px;font-weight:700}
+@media(max-width:650px){
+ .sheepManagerCard{margin-bottom:11px;padding:10px;border-radius:14px}
+ .sheepManagerHeading{gap:8px;margin-bottom:9px}.sheepManagerIcon{width:34px;height:34px;border-radius:10px}.sheepManagerHeading h2{font-size:15px}.sheepManagerHeading p{font-size:10px}
+ .sheepStats{gap:5px;margin-bottom:9px}.sheepStat{min-height:99px;padding:7px 3px;border-radius:11px;gap:4px}.sheepStat>span{gap:3px;font-size:9px}.sheepStat>span svg{width:14px;height:14px}.sheepStat>strong{font-size:16px}.sheepStat>strong small{font-size:9px}.sheepStat>button{gap:3px;padding:4px 5px;font-size:9px}.sheepStat>button svg{width:12px;height:12px}
+ .sheepSaleForm{padding:9px}.sheepSaleFields{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.sheepSaleFields label{font-size:10px}.sheepSaleFields input{min-height:38px;padding:7px 8px;font-size:12px}.sheepSaleFields label:nth-child(3){grid-column:1/-1}
+ .sheepCreditItem{grid-template-columns:minmax(0,1fr);gap:6px}.sheepCreditDetails{text-align:right}.sheepCreditDetails span{justify-content:flex-start}.sheepSettlementForm{grid-template-columns:minmax(0,1fr) auto auto}
+}
+@media(max-width:360px){.sheepStat>span{font-size:8px}.sheepStat>strong{font-size:14px}.sheepStat>button{font-size:8px}.sheepSettlementForm{grid-template-columns:1fr 1fr}.sheepSettlementForm label{grid-column:1/-1}}
+
+/* Sheep trading is kept in its own collapsible controls and transaction ledger. */
+.sheepDisclosureButton{width:100%;display:flex;align-items:center;gap:8px;min-height:44px;margin-top:9px;padding:9px 12px;border:1px solid #e6e9df;border-radius:11px;background:#fff;color:#536c57;font-weight:800;text-align:right}
+.sheepDisclosureButton>svg:first-child{width:16px;height:16px;transform:translateY(-1px)}
+.sheepDisclosureButton span{flex:1}.sheepDisclosureButton[aria-expanded="true"]>svg:last-child{transform:rotate(180deg)}
+.saleDisclosureButton{border-color:#eadfe0;background:#fffafb;color:#744651}.purchaseDisclosureButton{border-color:#e0e9d8;background:#f8fbf5;color:#426b48}
+.sheepPurchaseForm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px;padding:12px;border:1px solid #e0e9d8;border-radius:13px;background:#fbfdf9}
+.sheepPurchaseForm label{display:grid;gap:5px;margin:0;color:#596a5b;font-size:12px;font-weight:700}.sheepPurchaseForm input{width:100%;min-height:40px;padding:8px;border:1px solid #dfe7dd;border-radius:9px;background:#fff;color:#23372a}
+.sheepPurchaseForm>small{grid-column:1/-1;color:#778579;font-size:11px}.sheepSubmitPurchase{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:39px;padding:7px 12px;border:0;border-radius:9px;background:#356849;color:#fff;font-weight:800}
+.sheepTransactions{margin-top:10px;border:1px solid #dfe8dd;border-radius:12px;background:#fff;overflow:hidden}.sheepTransactions>summary{display:flex;align-items:center;gap:8px;padding:10px 12px;list-style:none;cursor:pointer;color:#3d694c;font-weight:800}.sheepTransactions>summary::-webkit-details-marker{display:none}.sheepTransactions>summary span{display:flex;align-items:center;gap:7px}.sheepTransactions>summary b{min-width:22px;padding:2px 6px;border-radius:10px;background:#edf4e9;text-align:center;font-size:11px}.sheepTransactions>summary>svg:last-child{margin-right:auto;transition:transform .2s}.sheepTransactions[open]>summary>svg:last-child{transform:rotate(180deg)}
+.sheepTransactionList{padding:0 10px 10px}.sheepTransaction{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 4px;border-top:1px solid #edf0eb}.sheepTransaction>span{display:grid;gap:2px}.sheepTransaction strong{font-size:13px;color:#435548}.sheepTransaction small{font-size:11px;color:#839087}.sheepTransaction>b{flex:none;color:#496c4d;font-size:13px}
+@media(max-width:650px){.sheepPurchaseForm{grid-template-columns:1fr 1fr;padding:9px;gap:6px}.sheepPurchaseForm label{font-size:10px}.sheepPurchaseForm input{min-height:38px;font-size:12px}.sheepPurchaseForm>small{font-size:10px}.sheepSubmitPurchase{font-size:12px}.sheepTransaction strong{font-size:12px}.sheepTransaction small{font-size:10px}.sheepTransaction>b{font-size:11px}}
+
+
+/* Larger, clearer sheep metrics with phone-friendly labels and breathing room. */
+.sheepStat{min-height:132px;padding:14px 10px;gap:8px;border-radius:16px;box-shadow:0 4px 12px #263d2e0a}
+.sheepStat>span{white-space:normal;font-size:14px;line-height:1.35}
+.sheepStat>span svg{width:15px;height:15px;flex:none;transform:translateY(-1px)}
+.sheepStat>strong{font-size:25px;line-height:1.3}
+.sheepStat>strong small{font-size:14px}
+.sheepStat>button{min-height:32px;padding:6px 9px;font-size:12px}
+.sheepStatHint{font-size:11px}
+.sheepCreditDetails{direction:rtl;text-align:right}
+.sheepCreditDetails span{justify-content:flex-start;flex-wrap:wrap;line-height:1.5}
+.sheepCreditDetails b{font-size:12px}
+.sheepTransaction{flex-wrap:wrap}
+.sheepDeleteButton{display:inline-flex;align-items:center;justify-content:center;gap:4px;flex:none;min-height:36px;padding:6px 9px;border:1px solid #f1cbc6;border-radius:9px;background:#fff0ee;color:#b42318;font-size:12px;font-weight:800;white-space:nowrap}
+.sheepDeleteButton:hover{border-color:#d88a80;background:#fde2de}
+.sheepDeleteButton:disabled{opacity:.55;cursor:wait}
+@media(max-width:650px){
+ .sheepStats{gap:7px}
+ .sheepStat{min-height:126px;padding:9px 5px;gap:6px}
+ .sheepStat>span{font-size:11px;white-space:normal}
+ .sheepStat>span svg{width:14px;height:14px}
+ .sheepStat>strong{font-size:20px;white-space:normal;overflow-wrap:anywhere}
+ .sheepStat>strong small{font-size:11px}
+ .sheepStat>button{gap:4px;padding:5px 6px;font-size:10px}
+ .sheepStatHint{font-size:9px}
+ .sheepTransaction{align-items:flex-start;gap:6px}
+ .sheepTransaction>span{flex:1;min-width:0}
+ .sheepTransaction>b{width:100%;order:2}
+ .sheepDeleteButton{order:3;min-height:34px}
+ .sheepCreditDetails{display:grid;grid-template-columns:1fr 1fr;gap:5px 8px}
+}
+@media(max-width:360px){.sheepStat>span{font-size:10px}.sheepStat>strong{font-size:18px}.sheepStat>button{font-size:9px}}
+
+
+/* Single, collapsible operating-expense group for sheep; each category opens the expense entry form. */
+.sheepOperatingExpenses{margin:0 0 12px;border:1px solid #eadfe0;border-radius:14px;background:linear-gradient(145deg,#fff9fa,#fff);overflow:hidden}
+.sheepOperatingExpenses>summary{display:grid;grid-template-columns:36px minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;gap:2px 9px;padding:10px 11px;list-style:none;cursor:pointer;color:#704955}
+.sheepOperatingExpenses>summary::-webkit-details-marker{display:none}
+.sheepOperatingIcon{grid-row:1/3;display:grid;width:36px;height:36px;place-items:center;border-radius:10px;background:#f8e9eb;color:#8d4653}
+.sheepOperatingExpenses>summary strong{font-size:13px;font-weight:850}
+.sheepOperatingExpenses>summary small{grid-column:2;color:#887a7d;font-size:10px}
+.sheepOperatingExpenses>summary>svg:last-child{grid-column:3;grid-row:1/3;transition:transform .2s}
+.sheepOperatingExpenses[open]>summary>svg:last-child{transform:rotate(180deg)}
+.sheepOperatingItems{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0 9px 9px}
+.sheepOperatingItems button{display:flex;min-width:0;min-height:42px;align-items:center;gap:7px;padding:7px 8px;border:1px solid #f0e5e6;border-radius:10px;background:#fff;color:#58464a;text-align:right}
+.sheepOperatingItems button>span{display:grid;width:27px;height:27px;flex:none;place-items:center;border-radius:8px;background:#fbf0f1;color:#8d5963}
+.sheepOperatingItems button strong{flex:1;font-size:11px;line-height:1.35;font-weight:750}
+.sheepOperatingItems button>svg{flex:none;color:#a89498}
+.sheepOperatingItems button:hover{border-color:#e8cdd1;background:#fffafb}
+@media(max-width:360px){.sheepOperatingExpenses>summary{gap:2px 7px;padding:9px}.sheepOperatingExpenses>summary strong{font-size:12px}.sheepOperatingItems{gap:5px;padding:0 7px 8px}.sheepOperatingItems button{gap:5px;padding:6px}.sheepOperatingItems button strong{font-size:10px}}
+
+/* Single, collapsible operating-expense group for poultry; each category opens the expense entry form. */
+.poultryOperatingExpenses{margin:0 0 12px;border:1px solid #dce8d8;border-radius:14px;background:linear-gradient(145deg,#f8fcf6,#fff);overflow:hidden}
+.poultryOperatingExpenses>summary{display:grid;grid-template-columns:38px minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;gap:2px 10px;padding:11px 12px;list-style:none;cursor:pointer;color:#365d40}
+.poultryOperatingExpenses>summary::-webkit-details-marker{display:none}
+.poultryOperatingIcon{grid-row:1/3;display:grid;width:38px;height:38px;place-items:center;border-radius:11px;background:#e7f2e2;color:#356849}
+.poultryOperatingExpenses>summary strong{font-size:14px;font-weight:850}
+.poultryOperatingExpenses>summary small{grid-column:2;color:#778579;font-size:10px}
+.poultryOperatingExpenses>summary>svg:last-child{grid-column:3;grid-row:1/3;transition:transform .2s}
+.poultryOperatingExpenses[open]>summary>svg:last-child{transform:rotate(180deg)}
+.poultryOperatingItems{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0 10px 10px}
+.poultryOperatingItems button{display:flex;min-width:0;min-height:43px;align-items:center;gap:7px;padding:7px 8px;border:1px solid #e6eee3;border-radius:10px;background:#fff;color:#405948;text-align:right}
+.poultryOperatingItems button>span{display:grid;width:28px;height:28px;flex:none;place-items:center;border-radius:8px;background:#f0f6ed;color:#527c58}
+.poultryOperatingItems button strong{flex:1;font-size:11px;line-height:1.35;font-weight:750}
+.poultryOperatingItems button>svg{flex:none;color:#94a397}
+.poultryOperatingItems button:hover{border-color:#cbdcc6;background:#fbfdf9}
+@media(max-width:360px){.poultryOperatingExpenses>summary{gap:2px 7px;padding:9px}.poultryOperatingExpenses>summary strong{font-size:13px}.poultryOperatingItems{gap:5px;padding:0 7px 8px}.poultryOperatingItems button{gap:5px;padding:6px}.poultryOperatingItems button strong{font-size:10px}}
+
+/* Four clear livestock indicators; pair the current count and acquisition total on phones. */
+.sheepStats,.poultryStats{grid-template-columns:repeat(4,minmax(0,1fr))}
+.purchaseTotalStat>span svg{color:#b07b28!important}
+.sheepDeathForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px;padding:12px;border:1px solid #ead8d2;border-radius:13px;background:#fffaf8}
+.sheepDeathForm label{display:grid;gap:5px;color:#73564d;font-size:12px;font-weight:750}
+.sheepDeathForm input{width:100%;min-height:40px;padding:8px 10px;border:1px solid #eadfd9;border-radius:9px;background:#fff;color:#342d2a;font-size:14px}
+.sheepDeathForm .sheepDeathNote,.sheepDeathForm>small{grid-column:1/-1}
+.sheepDeathForm>small{color:#82736e;font-size:11px}
+.sheepSubmitDeath{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:8px 13px;border:0;border-radius:10px;background:#8a5147;color:#fff;font-size:12px;font-weight:850}
+.livestockFinanceSummary{margin:14px 0 18px;padding:14px;border:1px solid #dce6d8;border-radius:16px;background:linear-gradient(145deg,#f5faf2,#fff 70%);direction:rtl}
+.livestockFinanceSummary h3{margin:0 0 10px;color:#334f3a;font-size:15px;font-weight:850}
+.livestockFinanceMetrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.livestockCarryoverCard{margin:0 0 12px;border:1px solid #c9d9bd;border-radius:14px;background:linear-gradient(125deg,#eff8e9,#fff9e9);overflow:hidden}
+.livestockCarryoverCard>summary{display:grid;grid-template-columns:1fr auto;align-items:center;gap:5px 12px;padding:13px;cursor:pointer;list-style:none}
+.livestockCarryoverCard>summary::-webkit-details-marker{display:none}
+.livestockCarryoverCard>summary>span{display:flex;align-items:center;gap:8px;color:#365b3e;font-size:14px;font-weight:900}
+.livestockCarryoverCard>summary>span svg{color:#9c7623}
+.livestockCarryoverCard>summary>strong{grid-column:2;grid-row:1/3;color:#294b34;font-size:21px;white-space:nowrap}
+.livestockCarryoverCard>summary>strong small{font-size:11px}
+.livestockCarryoverCard>summary>small{grid-column:1;color:#657565;font-size:10px;line-height:1.5}
+.livestockCarryoverHistory{display:grid;gap:7px;padding:10px 13px;border-top:1px solid #e2ead9;color:#506252;font-size:11px}
+.livestockCarryoverRow{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:7px 8px;border-radius:9px;background:#ffffffc9}
+.livestockCarryoverRow b{grid-column:1/-1;color:#365b3e}
+.livestockCarryoverRow.current{background:#e7f1df;font-weight:800}
+.livestockCarryoverActions{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap;margin-top:3px}
+.livestockCarryoverEdit{padding:6px 10px;border:1px solid #d4e1ce;border-radius:8px;background:#fff;color:#3e6245;font-size:10px;font-weight:850}
+.livestockCarryoverEdit.primary{border-color:#356849;background:#356849;color:#fff}
+.livestockCarryoverEdit:disabled{opacity:.45;cursor:not-allowed}
+.purchaseCapitalChoice{grid-column:1/-1;display:flex!important;align-items:center;gap:8px;padding:8px 10px;border:1px solid #cde0c7;border-radius:9px;background:#f3faf0;color:#2f593b!important;font-size:11px!important;font-weight:800}
+.purchaseCapitalChoice input{width:17px!important;height:17px!important;min-height:17px!important;flex:none;accent-color:#356849}
+.purchaseLotsCard{margin:8px 0 4px;padding:10px 11px;border:1px solid #d8e5d3;border-radius:12px;background:#f7fbf5;display:grid;gap:8px}
+.purchaseLotsHeader{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.purchaseLotsHeader strong{color:#2f5439;font-size:12px;font-weight:850}
+.purchaseLotsHeader small{color:#6a7b6d;font-size:10px;font-weight:750}
+.purchaseLotsList{display:grid;gap:6px}
+.purchaseLotItem{display:grid;gap:5px;padding:8px 9px;border:1px solid #e2eadf;border-radius:10px;background:#fff}
+.purchaseLotTop{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.purchaseLotTop strong{color:#2d4f38;font-size:12px;font-weight:850}
+.purchaseLotTop span{display:inline-flex;align-items:center;gap:4px;color:#6c7d70;font-size:10px;font-weight:750}
+.purchaseLotMeta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:10px;color:#68786b}
+.purchaseLotMeta span{display:grid;gap:1px;padding:5px 6px;border-radius:8px;background:#f6faf4}
+.purchaseLotMeta b{color:#2c563a;font-size:11px}
+.purchaseLotTag{color:#3d6b47;font-size:9px;font-weight:800}
+.purchaseLotDate{font-weight:700;color:#6d7d70;margin-right:4px}
+.purchaseLotsWrap{display:grid;gap:6px}
+.saleLotSelector{grid-column:1/-1}
+.saleLotSelector select{width:100%;min-height:40px;padding:7px 9px;border:1px solid #d8e3d4;border-radius:9px;background:#fff;color:#2e4a36;font-size:12px;font-weight:750}
+.saleProfitPreview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:8px 0;padding:8px 9px;border:1px solid #dce6d8;border-radius:11px;background:#f5faf2}
+.saleProfitPreview>span{display:grid;gap:2px;font-size:10px;color:#627366}
+.saleProfitPreview b{font-size:12px;color:#2c563a}
+.saleProfitPreview .salePreviewGross b{color:#1f6138;font-size:13px}
+.saleProfitPreview>small{grid-column:1/-1;color:#6c7d70;font-size:10px;border-top:1px solid #e3ece0;padding-top:5px}
+.saleAllocationEquation{color:#356849!important;font-weight:800}
+.livestockCarryoverEditForm{display:flex;align-items:end;gap:7px;flex-wrap:wrap;padding:10px 13px;border-top:1px solid #e2ead9}
+.livestockCarryoverEditForm label{display:grid;gap:4px;color:#657565;font-size:10px;font-weight:750}
+.livestockCarryoverEditForm input{width:150px;min-height:35px;padding:6px 8px;border:1px solid #d5dfd2;border-radius:8px;background:#fff;font-size:13px}
+.livestockCarryoverEditForm button{min-height:34px;padding:6px 10px;border:0;border-radius:8px;background:#456b43;color:#fff;font-size:10px;font-weight:850}
+.livestockCarryoverEditForm button[type=button]{border:1px solid #dce4d8;background:#fff;color:#59695a}
+.livestockCarryoverEditForm [role=alert]{flex-basis:100%;color:#a64439;font-size:10px}
+.livestockInventory{margin:10px 0 0;padding:12px;border:1px solid #dce6d8;border-radius:14px;background:#fff;overflow:hidden;direction:rtl}
+.livestockInventoryIntro{margin:0 0 10px;color:#778276;font-size:10px;line-height:1.65}
+.livestockInventoryStocks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-bottom:11px}
+.livestockInventoryStocks>div{display:grid;gap:3px;padding:9px;border:1px solid #e8ece5;border-radius:10px;background:#fafbf8;font-size:10px}
+.livestockInventoryStocks b{color:#416b48}.livestockInventoryStocks small{color:#849087;font-size:9px}
+.livestockInventoryForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px;border-radius:11px;background:#f7f9f5}
+.livestockInventoryForm label{display:grid;gap:4px;color:#667365;font-size:10px;font-weight:750}
+.livestockInventoryForm input,.livestockInventoryForm select{width:100%;min-width:0;min-height:35px;padding:6px 8px;border:1px solid #dfe6dc;border-radius:8px;background:#fff;color:#344438;font-size:12px}
+.livestockInventoryForm>button{display:flex;min-height:36px;align-items:center;justify-content:center;gap:6px;border:0;border-radius:9px;background:#456b43;color:#fff;font-size:11px;font-weight:850}
+.livestockInventoryForm>button:disabled{opacity:.55;cursor:not-allowed}
+.livestockInventoryForm>.inventoryCancelEdit{border:1px solid #dce4d8;background:#fff;color:#59695a}
+.livestockInventoryForm>.inventoryActionError,.livestockInventoryForm>.inventorySetupError{grid-column:1/-1;color:#a64439;font-size:10px}
+.livestockInventoryForm>.inventorySetupNote{grid-column:1/-1;color:#7b6b34;font-size:10px}
+.livestockInventoryHeading{display:flex;align-items:center;gap:6px;margin:0 0 8px;color:#52644f;font-size:13px;font-weight:850}
+.livestockInventoryLog{display:grid;gap:6px;margin-top:12px}.livestockInventoryLog>strong{display:block;margin:0 0 3px;color:#52644f;font-size:11px}
+.livestockInventoryLogRow{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px;border-bottom:1px solid #edf0eb;font-size:10px}
+.livestockInventoryLogRow>span:first-child{display:grid;gap:3px;min-width:0}.livestockInventoryLog small{display:flex;align-items:center;gap:4px;color:#839087;font-size:9px;flex-wrap:wrap}
+.inventoryRowActions{display:flex;flex:none;gap:4px}.inventoryRowActions button{display:grid;width:30px;height:30px;place-items:center;border:1px solid #dfe7dc;border-radius:8px;background:#fff;color:#526a53}.inventoryRowActions button:last-child{color:#a8483d}.inventoryRowActions button:disabled{opacity:.45;cursor:not-allowed}
+.operatingItemLabel{display:grid;flex:1!important;min-width:0;gap:1px;text-align:right;background:transparent!important;color:inherit!important;width:auto!important;height:auto!important;border-radius:0!important;place-items:start!important}
+.operatingItemStock{font-size:9px;font-weight:800;color:#3d6b47}
+.inventoryRemainingCard{margin:0 9px 10px;border:1px solid #d9e4d3;border-radius:12px;background:#f8fcf6;overflow:hidden}
+.inventoryRemainingCard>summary{display:flex;align-items:center;gap:8px;padding:9px 10px;list-style:none;cursor:pointer;color:#35593f}
+.inventoryRemainingCard>summary::-webkit-details-marker{display:none}
+.inventoryRemainingCard>summary>svg:last-child{margin-right:auto;transition:transform .2s}
+.inventoryRemainingCard[open]>summary>svg:last-child{transform:rotate(180deg)}
+.inventoryRemainingIcon{display:grid;width:30px;height:30px;flex:none;place-items:center;border-radius:9px;background:#e4f1df;color:#336442}
+.inventoryRemainingTitle{display:grid;gap:2px;min-width:0}
+.inventoryRemainingTitle strong{font-size:12px;font-weight:850}
+.inventoryRemainingTitle small{font-size:10px;color:#6f7d71}
+.inventoryRemainingBody{padding:0 10px 10px}
+.inventoryRemainingEmpty{margin:2px 0 0;color:#7a877b;font-size:10px;line-height:1.55}
+.inventoryRemainingGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.inventoryRemainingItem{display:grid;gap:3px;padding:8px 9px;border:1px solid #e2eadf;border-radius:10px;background:#fff;font-size:10px}
+.inventoryRemainingName{display:grid;gap:1px}
+.inventoryRemainingName strong{font-size:11px;color:#2f4c38}
+.inventoryRemainingName small{font-size:9px;color:#7e8c81}
+.inventoryRemainingItem b{font-size:12px;color:#356849}
+.inventoryRemainingItem>small{font-size:9px;color:#7d8b80;line-height:1.45}
+.inventoryItemModal{max-height:90vh;overflow-y:auto}
+.inventoryModalStockStrip{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}
+.inventoryModalStockStrip>span{display:grid;gap:2px;padding:6px 9px;border:1px solid #dce7d8;border-radius:10px;background:#f4faf1;font-size:10px}
+.inventoryModalStockStrip strong{color:#2f4c38;font-size:11px}
+.inventoryModalStockStrip b{color:#356849;font-size:11px}
+.inventoryModalStockStrip small{color:#78877a;font-size:9px}
+.inventoryActionSwitch{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.inventoryActionSwitch button{display:inline-flex;min-height:38px;align-items:center;justify-content:center;gap:6px;padding:7px 9px;border:1px solid #d7e2d3;border-radius:9px;background:#fff;color:#4f6454;font-size:11px;font-weight:800}
+.inventoryActionSwitch button.selected{border-color:#356849;background:#356849;color:#fff}
+.inventoryActionSwitch button:disabled{opacity:.55;cursor:not-allowed}
+.inventoryWideField{grid-column:1/-1}
+.inventoryVarietyChips{grid-column:1/-1;display:flex;gap:5px;flex-wrap:wrap}
+.inventoryVarietyChips button{padding:4px 8px;border:1px solid #d7e2d3;border-radius:999px;background:#fff;color:#46614d;font-size:10px;font-weight:750}
+.inventoryVarietyChips button.selected{border-color:#356849;background:#e6f3e3;color:#245235}
+.inventoryTotalPreview{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:6px 9px;border:1px solid #e1e8de;border-radius:8px;background:#fff;font-size:10px;color:#68776a}
+.inventoryTotalPreview strong{font-size:13px;color:#2c583c}
+.inventoryUseOnlyNote small{font-size:9px;color:#4a6b52;line-height:1.45;font-weight:750}
+.inventorySubmitButton{grid-column:1/-1}
+.financeInventoryTag{flex:none;padding:3px 7px;border:1px solid #d8e5d4;border-radius:999px;background:#f2f8ef;color:#446b4c;font-size:9px;font-weight:800;white-space:nowrap}
+@media(max-width:420px){.inventoryRemainingGrid{grid-template-columns:1fr}}
+.livestockFinanceMetric{display:grid;min-width:0;gap:7px;padding:12px;border:1px solid #e5ece2;border-radius:13px;background:#fff}
+.livestockFinanceMetric>span{display:flex;align-items:center;gap:7px;color:#667669;font-size:12px;font-weight:800}
+.capitalMetric>span svg{color:#b07b28}.profitMetric>span svg{color:#34784d}.lossMetric>span svg{color:#b64b3e}
+.livestockFinanceMetric>strong{color:#294331;font-size:23px;line-height:1.25;overflow-wrap:anywhere}
+.livestockFinanceMetric>strong small{font-size:13px}
+.livestockFinanceMetric.lossMetric>strong{color:#a64439}
+.livestockFinanceMetric>small{font-size:10px;line-height:1.45}
+.livestockFinanceHint{color:#7d887f}
+.livestockBatchCloseFooter{margin:14px 0 8px;padding-top:2px}
+.sheepCloseBatch,.poultryCloseBatch{display:flex;width:100%;min-height:58px;align-items:center;justify-content:center;gap:11px;margin-top:0;padding:12px 16px;border:1px solid #d6e1d3;border-radius:14px;background:#edf5e9;color:#365d40;font-size:15px;font-weight:850}
+.sheepCloseBatch svg,.poultryCloseBatch svg{width:25px;height:25px;flex:none;stroke-width:2.6}
+.sheepCloseBatch:disabled,.poultryCloseBatch:disabled{opacity:.55;cursor:not-allowed}
+.sheepBatchHint,.poultryBatchHint{margin:5px 2px 9px;color:#7b877d;font-size:10px;line-height:1.5;text-align:center}
+.livestockBatchArchive{margin-top:13px;padding-top:11px;border-top:1px solid #e6ece3}
+.livestockBatchArchiveToggle{list-style:none;cursor:pointer}.livestockBatchArchiveToggle::-webkit-details-marker{display:none}.livestockBatchArchiveToggle h4:after{content:"⌄";margin-right:auto;color:#829084}.livestockBatchArchive[open] .livestockBatchArchiveToggle h4:after{content:"⌃"}
+.livestockBatchArchive h4{display:flex;align-items:center;gap:7px;margin:0 0 8px;color:#405a45;font-size:13px;font-weight:850}
+.livestockBatchList{display:grid;gap:8px}
+.livestockBatchCard{position:relative;display:grid;gap:7px;padding:10px;border:1px solid #e4ebe1;border-radius:12px;background:#fff}
+.livestockBatchTitle{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#45584a}
+.livestockBatchTitle strong{font-size:12px}.livestockBatchTitle small{color:#899389;font-size:10px}
+.livestockBatchDetails,.livestockBatchTotals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;color:#758177;font-size:10px}
+.livestockBatchDetails span,.livestockBatchTotals span{display:grid;gap:3px}
+.livestockBatchDetails b,.livestockBatchTotals b{color:#43594a;font-size:11px}
+.livestockBatchTotals{grid-template-columns:repeat(2,minmax(0,1fr));padding-top:6px;border-top:1px solid #edf0eb}
+.livestockBatchDelete{display:inline-flex;min-height:32px;align-items:center;justify-content:center;gap:5px;justify-self:start;padding:5px 9px;border:1px solid #f0d1cd;border-radius:8px;background:#fff6f4;color:#a54b40;font-size:10px;font-weight:800}
+.livestockBatchNote{margin:7px 0 0;color:#869087;font-size:9px;line-height:1.45}
+@media(max-width:650px){
+ .sheepStats,.poultryStats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sheepDeathForm,.poultryDeathForm{grid-template-columns:1fr 1fr;padding:9px;gap:7px}
+ .sheepDeathForm label{font-size:10px}.sheepDeathForm input{min-height:38px;font-size:12px}
+ .sheepDeathForm .sheepDeathNote{grid-column:1/-1}
+ .livestockFinanceSummary{padding:11px}
+ .livestockFinanceMetric{padding:10px;gap:6px}
+ .livestockFinanceMetric>span{font-size:11px}
+ .livestockFinanceMetric>strong{font-size:19px}
+ .livestockFinanceMetric>small{font-size:9px}
+ .livestockBatchCard{padding:8px}.livestockBatchDetails,.livestockBatchTotals{gap:4px;font-size:9px}.livestockBatchDetails b,.livestockBatchTotals b{font-size:10px}
+}
+@media(max-width:360px){
+ .sheepDeathForm,.poultryDeathForm{grid-template-columns:1fr}
+ .sheepDeathForm .sheepDeathNote,.poultryDeathForm .poultryDeathNote{grid-column:auto}
+ .livestockFinanceMetrics{grid-template-columns:1fr}
+}
+.sheepLossList article,.poultryLossList article{position:relative}
+.sheepLossList article>.sheepDeleteButton,.poultryLossList article>.poultryDeleteButton{margin-inline-start:auto}
+@media(max-width:650px){.sheepLossList article>.sheepDeleteButton,.poultryLossList article>.poultryDeleteButton{min-height:34px;padding:5px 8px;font-size:10px}}
+
+
+/* Clear color cues for livestock actions: sale, purchase, and loss. */
+.sheepDisclosureButton.saleDisclosureButton,
+.poultryDisclosureButton.saleDisclosureButton {
+  color: #fff;
+  border-color: #780d2c;
+  background: linear-gradient(135deg, #a51e43 0%, #760d2b 100%);
+  box-shadow: 0 3px 9px rgba(118, 13, 43, .18);
+}
+.sheepDisclosureButton.purchaseDisclosureButton,
+.poultryDisclosureButton.purchaseDisclosureButton {
+  color: #fff;
+  border-color: #174b32;
+  background: linear-gradient(135deg, #286747 0%, #17452f 100%);
+  box-shadow: 0 3px 9px rgba(23, 69, 47, .17);
+}
+.sheepDisclosureButton.deathDisclosureButton,
+.poultryDisclosureButton.deathDisclosureButton {
+  color: #fff;
+  border-color: #9a3c0a;
+  background: linear-gradient(135deg, #c65b18 0%, #96380b 100%);
+  box-shadow: 0 3px 9px rgba(150, 56, 11, .18);
+}
+.sheepDisclosureButton.saleDisclosureButton > svg:first-child,
+.poultryDisclosureButton.saleDisclosureButton > svg:first-child,
+.sheepDisclosureButton.purchaseDisclosureButton > svg:first-child,
+.poultryDisclosureButton.purchaseDisclosureButton > svg:first-child,
+.sheepDisclosureButton.deathDisclosureButton > svg:first-child,
+.poultryDisclosureButton.deathDisclosureButton > svg:first-child {
+  width: 27px;
+  height: 27px;
+  padding: 4px;
+  flex: 0 0 27px;
+  border: 1px solid rgba(255, 255, 255, .28);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .14);
+  stroke-width: 2.4;
+}
+.sheepDisclosureButton.saleDisclosureButton:hover,
+.poultryDisclosureButton.saleDisclosureButton:hover { background: linear-gradient(135deg, #b3294e 0%, #841333 100%); }
+.sheepDisclosureButton.purchaseDisclosureButton:hover,
+.poultryDisclosureButton.purchaseDisclosureButton:hover { background: linear-gradient(135deg, #337954 0%, #20573a 100%); }
+.sheepDisclosureButton.deathDisclosureButton:hover,
+.poultryDisclosureButton.deathDisclosureButton:hover { background: linear-gradient(135deg, #d56a25 0%, #a64210 100%); }
+.sheepDisclosureButton:focus-visible,
+.poultryDisclosureButton:focus-visible { outline: 3px solid rgba(47, 112, 77, .3); outline-offset: 2px; }
+
+.sheepSaleForm, .poultrySaleForm { border-color: #e8bdc8; background: linear-gradient(145deg, #fff9fa, #fff1f4); }
+.sheepSaleForm h3, .poultrySaleForm h3 { color: #8b1737; }
+.sheepSubmitSale, .poultrySubmitSale { background: linear-gradient(135deg, #a51e43, #760d2b); box-shadow: 0 2px 7px rgba(118, 13, 43, .18); }
+.sheepPurchaseForm, .poultryPurchaseForm { border-color: #b9d2c0; background: linear-gradient(145deg, #f5fbf6, #eaf4ed); }
+.sheepSubmitPurchase, .poultrySubmitPurchase { background: linear-gradient(135deg, #286747, #17452f); box-shadow: 0 2px 7px rgba(23, 69, 47, .17); }
+.sheepDeathForm, .poultryDeathForm { border-color: #e8c4a9; background: linear-gradient(145deg, #fff9f4, #fff1e5); }
+.sheepSubmitDeath, .poultrySubmitDeath { background: linear-gradient(135deg, #c65b18, #96380b); box-shadow: 0 2px 7px rgba(150, 56, 11, .18); }
+.sheepSubmitSale:hover:not(:disabled), .poultrySubmitSale:hover:not(:disabled) { background: #68102b; }
+.sheepSubmitPurchase:hover:not(:disabled), .poultrySubmitPurchase:hover:not(:disabled) { background: #123d29; }
+.sheepSubmitDeath:hover:not(:disabled), .poultrySubmitDeath:hover:not(:disabled) { background: #853108; }
+
+/* Project action hierarchy: operating expenses, customers, and compact livestock indicators. */
+.sheepOperatingExpenses,.poultryOperatingExpenses{border-color:#b47a08;background:linear-gradient(140deg,#fff7da,#fffdf4);box-shadow:0 3px 10px #8a5b1014}
+.sheepOperatingExpenses>summary,.poultryOperatingExpenses>summary{color:#765000}
+.sheepOperatingExpenses .sheepOperatingIcon,.poultryOperatingExpenses .poultryOperatingIcon{background:#e5ad2a;color:#573900}
+.customerDisclosure{border:1px solid #28744f;border-radius:14px;background:linear-gradient(135deg,#e9f5ed,#d9ecdf);box-shadow:0 4px 14px #24573b18}
+.customerDisclosure>summary{display:flex;align-items:center;gap:10px;color:#17583a;font-weight:850}
+.customerDisclosure>summary>svg:first-child{width:34px;height:34px;padding:7px;border-radius:11px;background:#276c49;color:white;stroke-width:2.2}
+.sheepStats,.poultryStats{gap:7px}
+.sheepStat,.poultryStat{min-height:108px;padding:8px 6px;gap:5px;border-radius:13px}
+.sheepStat>span,.poultryStat>span{font-size:11px}
+.sheepStat>strong,.poultryStat>strong{font-size:19px}
+.sheepStat>span svg,.poultryStat>span svg{width:14px;height:14px}
+.deathCountStat{border-color:#e5c4aa;background:#fff7f0}
+.deathCountStat>span svg{color:#ad4b14}
+.livestockRecordsGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
+@media(max-width:650px){.sheepStat,.poultryStat{min-height:96px;padding:7px 4px}.sheepStat>strong,.poultryStat>strong{font-size:17px}.livestockRecordsGrid{gap:7px}}
+
+/* Compact, scannable livestock header beneath the project photo. */
+.mainContent:has(.sheepManagerCard),.mainContent:has(.poultryManagerCard){padding-top:8px}
+.mainContent:has(.sheepManagerCard)>.sectionHeading,.mainContent:has(.poultryManagerCard)>.sectionHeading{display:none}
+.purchaseTotalBanner{display:flex;justify-content:flex-start;margin:0 0 7px}
+.purchaseTotalBanner .purchaseTotalStat{width:min(230px,100%);min-height:66px;padding:7px 12px;border-color:#dce7dd;border-radius:13px;background:#fff;box-shadow:0 3px 10px #223d2b0a}
+.purchaseTotalBanner .purchaseTotalStat>span{font-size:11px}
+.purchaseTotalBanner .purchaseTotalStat>strong{font-size:18px}
+.purchaseTotalBanner .purchaseTotalStat>button{min-height:25px;padding:3px 7px;font-size:10px}
+.purchaseTotalBanner .purchaseTotalStat .sheepStatHint,.purchaseTotalBanner .purchaseTotalStat .poultryStatHint{display:none}
+.sheepManagerHeading,.poultryManagerHeading{margin-bottom:6px}
+.livestockRecordsGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:650px){.mainContent:has(.sheepManagerCard),.mainContent:has(.poultryManagerCard){padding:5px 10px 85px}.purchaseTotalBanner{margin-bottom:5px}.purchaseTotalBanner .purchaseTotalStat{width:48%;min-height:61px}.livestockRecordsGrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}}
+.sheepManagerHeading,.poultryManagerHeading{display:flex;align-items:center;gap:9px;min-height:72px;margin:0 0 8px}
+.sheepManagerHeading>div:first-of-type,.poultryManagerHeading>div:first-of-type{min-width:0}
+.sheepManagerHeading .purchaseTotalBanner,.poultryManagerHeading .purchaseTotalBanner{display:flex;justify-content:flex-start;margin:0 auto 0 0;flex:0 0 auto}
+.purchaseTotalBanner .purchaseTotalStat{width:132px;min-height:62px;gap:3px;padding:6px 8px}
+.purchaseTotalBanner .purchaseTotalStat>span{font-size:10px}
+.purchaseTotalBanner .purchaseTotalStat>strong{font-size:16px}
+.purchaseTotalBanner .purchaseTotalStat>button{min-height:22px;padding:2px 6px;font-size:9px}
+.sheepStats,.poultryStats{align-items:stretch}
+.sheepStat,.poultryStat{height:108px;min-height:108px;justify-content:space-evenly}
+.livestockBatchCloseFooter{margin-top:12px}
+@media(max-width:650px){.sheepManagerHeading,.poultryManagerHeading{min-height:68px;gap:6px}.purchaseTotalBanner .purchaseTotalStat{width:112px;min-height:60px;padding:5px}.sheepManagerHeading h2,.poultryManagerHeading h2{font-size:15px}.sheepManagerHeading p,.poultryManagerHeading p{font-size:9px}.sheepStat,.poultryStat{height:96px;min-height:96px}}
+
+/* Illustrated livestock metric cards inspired by the user's reference. */
+.sheepStats,.poultryStats{gap:9px}
+.sheepStat.statCount,.poultryStat.statCount,.sheepStat.statPrice,.poultryStat.statPrice,.sheepStat.statSold,.poultryStat.statSold,.sheepStat.statDeath,.poultryStat.statDeath{
+ position:relative;display:flex;align-items:flex-start;justify-content:center;gap:5px;padding:10px 10px 10px 76px;text-align:right;overflow:hidden;border-radius:16px
+}
+.sheepStat.statCount,.poultryStat.statCount{background:#eaf5eb;border-color:#b8d4bc;color:#245d38}
+.sheepStat.statPrice,.poultryStat.statPrice{background:#fff7df;border-color:#e6d39a;color:#735a17}
+.sheepStat.statSold,.poultryStat.statSold{background:#eaf4fb;border-color:#bbd3e4;color:#245b7c}
+.sheepStat.statDeath,.poultryStat.statDeath{background:#fff0eb;border-color:#e8c1b2;color:#91421f}
+.sheepStat>span,.poultryStat>span{justify-content:flex-start;text-align:right;font-size:12px;white-space:normal;color:inherit}
+.sheepStat>span svg,.poultryStat>span svg{display:none}
+.sheepStat.statCount>span:before,.poultryStat.statCount>span:before,.sheepStat.statPrice>span:before,.poultryStat.statPrice>span:before,.sheepStat.statSold>span:before,.poultryStat.statSold>span:before,.sheepStat.statDeath>span:before,.poultryStat.statDeath>span:before{
+ position:absolute;left:10px;top:50%;display:grid;place-items:center;width:56px;height:56px;transform:translateY(-50%);border-radius:50%;font-size:32px;line-height:1;box-shadow:inset 0 0 0 1px #ffffff88
+}
+.sheepStat.statCount>span:before{content:"🐑";background:#d5ebd7}
+.poultryStat.statCount>span:before{content:"🐔";background:#d5ebd7}
+.sheepStat.statPrice>span:before,.poultryStat.statPrice>span:before{content:"🏷️";background:#f4e7b7}
+.sheepStat.statSold>span:before,.poultryStat.statSold>span:before{content:"📦";background:#d7eaf6}
+.sheepStat.statDeath>span:before{content:"🐑";background:#f7dcd2;filter:saturate(.8)}
+.poultryStat.statDeath>span:before{content:"🐔";background:#f7dcd2;filter:saturate(.8)}
+.sheepStat.statDeath>span:after,.poultryStat.statDeath>span:after{content:"!";position:absolute;left:49px;top:9px;width:20px;height:20px;border-radius:50%;background:#bf4c2b;color:white;font-size:13px;font-weight:900;text-align:center;line-height:20px}
+.sheepStat>strong,.poultryStat>strong{align-self:flex-start;font-size:21px;color:inherit}
+.sheepStat>button,.poultryStat>button{align-self:flex-start}
+@media(max-width:650px){.sheepStat.statCount,.poultryStat.statCount,.sheepStat.statPrice,.poultryStat.statPrice,.sheepStat.statSold,.poultryStat.statSold,.sheepStat.statDeath,.poultryStat.statDeath{height:108px;min-height:108px;padding-left:69px;padding-right:7px}.sheepStat.statCount>span:before,.poultryStat.statCount>span:before,.sheepStat.statPrice>span:before,.poultryStat.statPrice>span:before,.sheepStat.statSold>span:before,.poultryStat.statSold>span:before,.sheepStat.statDeath>span:before,.poultryStat.statDeath>span:before{left:7px;width:49px;height:49px;font-size:28px}.sheepStat>span,.poultryStat>span{font-size:10px}.sheepStat>strong,.poultryStat>strong{font-size:18px}}
+
+/* House dashboard: remove redundant top actions and place budget in one warm strip. */
+.homePageContent{padding-top:8px}
+.homePageContent>.sectionHeading{display:none}
+.homePageContent .sectionActionsRow{display:none}
+.homePageContent .homeBudgetSummary{display:grid;grid-template-columns:minmax(0,1fr) minmax(145px,.85fr) minmax(0,1fr);grid-template-areas:"remaining income spacer";align-items:center;gap:8px;margin:0 0 10px;padding:9px 12px;border:1px solid #b9891e;border-radius:16px;background:linear-gradient(125deg,#f6dfa0,#e4c063 55%,#d6ad45);box-shadow:0 5px 15px #88651722}
+.homePageContent .homeBudgetSummary .houseSalaryOnly{grid-area:income;display:flex;justify-content:center;min-width:0}
+.homePageContent .homeBudgetSummary .homeRemainderCard{grid-area:remaining;min-height:75px;padding:8px 10px;gap:3px;border:1px solid #c59b39;border-radius:12px;background:#fff8df;box-shadow:none}
+.homePageContent .homeBudgetSummary .salaryCard{width:min(100%,190px);min-height:68px;padding:7px 10px;align-items:center;justify-content:center;gap:2px;border:1px solid #b88822;border-radius:13px;background:linear-gradient(140deg,#fff4ce,#fbe8a8);box-shadow:0 3px 8px #7c5c1b1c;text-align:center}
+.homePageContent .homeBudgetSummary .salaryCard .homeBudgetMetric{justify-content:center;gap:6px}
+.homePageContent .homeBudgetSummary .salaryCard .homeMetricIcon{width:27px;height:27px;border-radius:8px;background:#d6ab38;color:#634800}
+.homePageContent .homeBudgetSummary .salaryCard .homeMetricIcon svg{width:15px;height:15px}
+.homePageContent .homeBudgetSummary .salaryCard .eyebrow,.homePageContent .homeBudgetSummary .homeRemainderCard .eyebrow{font-size:10px;color:#71550e}
+.homePageContent .homeBudgetSummary .salaryCard strong,.homePageContent .homeBudgetSummary .homeRemainderCard strong{font-size:18px;color:#624900}
+.homePageContent .homeBudgetSummary .salaryCard button{min-height:24px;padding:2px 7px;border-color:#d7b955;background:#fff9e8;color:#674f12;font-size:9px}
+.homePageContent .homeBudgetSummary .incomeActionIcon{width:20px;height:18px;background:#e9d48c;color:#735710}
+.homePageContent .homeBudgetSummary .remainingMetricIcon{width:25px;height:25px;background:#eedda9;color:#705611}
+.homePageContent .homeBudgetSummary .homeRemainderCard.overBudget{background:#fff0e7;border-color:#da9c63}
+.homePageContent .homeBudgetSummary .homeRemainderCard.overBudget strong{color:#8b471d}
+.homePageContent .homeBudgetSummary .homeRemainderMeta{font-size:8px;color:#776632}
+.homePageContent .contentLayout{gap:10px}
+.homePageContent .categoryGrid{margin-top:0;gap:8px}
+.homePageContent .sectionHeading{margin:0}
+@media(max-width:650px){.homePageContent{padding:5px 10px 85px}.homePageContent .homeBudgetSummary{grid-template-columns:minmax(0,1fr) minmax(112px,.8fr) minmax(0,1fr);grid-template-areas:"remaining income spacer";gap:5px;padding:7px;border-radius:14px;margin-bottom:7px}.homePageContent .homeBudgetSummary .homeRemainderCard{min-height:66px;padding:6px}.homePageContent .homeBudgetSummary .salaryCard{min-height:60px;padding:5px;width:100%;max-width:145px}.homePageContent .homeBudgetSummary .salaryCard strong,.homePageContent .homeBudgetSummary .homeRemainderCard strong{font-size:16px}.homePageContent .homeBudgetSummary .homeBudgetMetric{gap:4px}.homePageContent .homeBudgetSummary .homeRemainderMeta{display:none}.homePageContent .categoryGrid{gap:6px}.homePageContent .categoryCard{padding:9px}.homePageContent .categoryCard>strong{font-size:11px;padding-bottom:5px}.homePageContent .categoryCard button{padding:6px;font-size:9px}}
+
+
+/* Batch cash capital: editable opening balance, live cash balance and spend. */
+.livestockOpeningCapital{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 10px;padding:11px 13px;border:1px solid #d9e5d6;border-radius:13px;background:linear-gradient(120deg,#f2f8ef,#fff)}
+.livestockOpeningCapitalText{display:grid;gap:4px;min-width:0}
+.livestockOpeningCapitalText>span{display:flex;align-items:center;gap:7px;color:#526a57;font-size:12px;font-weight:850}
+.livestockOpeningCapitalText>span svg{color:#a67925}
+.livestockOpeningCapitalText>strong{color:#294b34;font-size:17px}
+.livestockOpeningCapitalText>small{color:#7b897c;font-size:10px;line-height:1.4}
+.livestockOpeningCapital>button,.livestockOpeningCapital form>button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:7px 10px;border:1px solid #cdddc9;border-radius:9px;background:#fff;color:#3c6245;font-size:11px;font-weight:800;white-space:nowrap}
+.livestockOpeningCapital form{display:flex;align-items:end;gap:7px;flex-wrap:wrap}
+.livestockOpeningCapital form label{display:grid;gap:4px;color:#68776b;font-size:10px;font-weight:750}
+.livestockOpeningCapital form input{width:min(175px,38vw);min-height:36px;padding:6px 9px;border:1px solid #cbd8c8;border-radius:8px;background:#fff;color:#293f2e;font-size:14px}
+.livestockOpeningCapital form>small{flex-basis:100%;color:#a64439;font-size:10px}
+.livestockFinanceMetric.cashBalanceMetric{border-color:#c9dfcd;background:linear-gradient(145deg,#eff8ee,#fff)}
+.livestockFinanceMetric.cashBalanceMetric>span svg{color:#36794c}
+.livestockFinanceMetric.cashBalanceMetric>strong{color:#285d39}
+.livestockFinanceMetric.cashBalanceMetric.lossMetric>strong{color:#a64439}
+.livestockFinanceMetric.spendingMetric{border-color:#eadcb2;background:linear-gradient(145deg,#fff9e9,#fff)}
+.livestockFinanceMetric.spendingMetric>span svg{color:#a67925}
+.livestockBatchTotals{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:650px){.livestockOpeningCapital{align-items:flex-start;padding:9px;gap:7px}.livestockOpeningCapitalText>span{font-size:11px}.livestockOpeningCapitalText>strong{font-size:15px}.livestockOpeningCapitalText>small{font-size:9px}.livestockOpeningCapital>button,.livestockOpeningCapital form>button{min-height:34px;padding:6px 8px;font-size:10px}.livestockOpeningCapital form{align-items:stretch}.livestockOpeningCapital form label{min-width:0;flex:1}.livestockOpeningCapital form input{width:100%}}
+.livestockFinanceMetric.capitalReturnedMetric{border-color:#cfe0d0;background:linear-gradient(145deg,#eff8ef,#fff)}
+.livestockFinanceMetric.capitalReturnedMetric>span svg{color:#34784d}
+.livestockFinanceMetric.saleProfitMetric{border-color:#e4d4aa;background:linear-gradient(145deg,#fff8e8,#fff)}
+.livestockFinanceMetric.saleProfitMetric>span svg{color:#ad7b22}
+.archivedBatchTransactions{padding-top:6px;border-top:1px solid #edf0eb}
+.archivedBatchTransactions>summary{padding:7px 8px;border-radius:8px;background:#f4f7f1;color:#536653;font-size:11px;font-weight:800;cursor:pointer}
+.archivedBatchTransactions>div{display:grid;gap:4px;padding:6px 3px}
+.archivedBatchTransactions p{display:flex;justify-content:space-between;gap:8px;margin:0;padding:6px;border-bottom:1px solid #f0f2ee;color:#6c786d;font-size:10px}
+.archivedBatchTransactions p b{color:#455b48;white-space:nowrap}
+
+/* Interactive livestock finance cards: keep the four key figures prominent and details tucked underneath. */
+.livestockFinanceMetrics{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.livestockFinanceMetric{display:block;padding:0;overflow:hidden;transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease}
+.livestockFinanceMetric>summary{position:relative;display:grid;gap:7px;min-height:146px;padding:13px;list-style:none;cursor:pointer}
+.livestockFinanceMetric>summary::-webkit-details-marker{display:none}
+.livestockFinanceMetric>summary>span:first-child{display:flex;align-items:center;gap:7px;color:#53675a;font-size:12px;font-weight:850}
+.livestockFinanceMetric>summary>strong{color:#294331;font-size:24px;line-height:1.25;overflow-wrap:anywhere}
+.livestockFinanceMetric>summary>strong small{font-size:13px}
+.livestockFinanceMetric>summary>.livestockFinanceHint{font-size:10px;line-height:1.45;color:#748075}
+.financeCardPrompt{display:flex;align-items:center;gap:4px;margin-top:auto;color:#607566;font-size:10px;font-weight:800}
+.financeChevron{font-size:17px;line-height:.8;transition:transform .18s ease}
+.livestockFinanceMetric[open]{border-color:#b8cdb8;box-shadow:0 5px 16px #263b2814}
+.livestockFinanceMetric[open] .financeChevron{transform:rotate(180deg)}
+.livestockFinanceDetails{display:grid;gap:0;padding:2px 12px 10px;border-top:1px solid #edf1eb}
+.livestockFinanceDetailRow{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid #f0f2ee;color:#516154;font-size:11px}
+.livestockFinanceDetailRow:last-child{border-bottom:0}
+.livestockFinanceDetailRow>span{display:grid;gap:4px;min-width:0}
+.livestockFinanceDetailRow strong{font-size:11px;color:#435a48}
+.livestockFinanceDetailRow small{font-size:9px;line-height:1.4;color:#7d887e}
+.livestockFinanceDetailRow>b{flex:none;text-align:left;color:#344d3a;font-size:11px}
+.livestockFinanceEmpty{display:block;padding:10px 12px;border-top:1px solid #edf1eb;color:#7b867d;font-size:10px}
+.livestockFinanceMetric.spendingMetric{border-color:#eadcb2;background:linear-gradient(145deg,#fff9e9,#fff)}
+.livestockFinanceMetric.spendingMetric>summary>span:first-child svg{color:#a67925}
+.livestockFinanceMetric.saleProfitMetric{border-color:#e4d4aa;background:linear-gradient(145deg,#fff8e8,#fff)}
+.livestockFinanceMetric.saleProfitMetric>summary>span:first-child svg{color:#ad7b22}
+.livestockFinanceMetric.capitalReturnedMetric{border-color:#cfe0d0;background:linear-gradient(145deg,#eff8ef,#fff)}
+.livestockFinanceMetric.capitalReturnedMetric>summary>span:first-child svg{color:#34784d}
+.livestockSaleBreakdown{display:grid;gap:6px;padding:9px 12px;border-top:1px solid #edf1eb}
+.livestockSaleBreakdown>span{display:flex;justify-content:space-between;gap:10px;color:#68756a;font-size:10px}
+.livestockSaleBreakdown b{color:#344d3a;text-align:left}
+.archivedBatchTransactions{border-top:1px solid #edf0eb}
+.archivedBatchTransactions>summary{padding:8px 0;color:#4b6250;font-size:11px;font-weight:800;cursor:pointer}
+.archivedBatchTransactions .livestockFinanceDetails{padding-right:0;padding-left:0}
+@media(max-width:480px){
+ .livestockFinanceMetrics{gap:7px}
+ .livestockFinanceMetric>summary{min-height:142px;padding:10px;gap:6px}
+ .livestockFinanceMetric>summary>strong{font-size:19px}
+ .livestockFinanceMetric>summary>span:first-child{font-size:10px}
+ .livestockFinanceMetric>summary>.livestockFinanceHint{font-size:9px}
+ .financeCardPrompt{font-size:9px}
+ .livestockSaleBreakdown{padding:8px 10px}
+ .livestockSaleBreakdown>span{font-size:9px}
+}
+.financeDetailDelete{display:grid;flex:none;place-items:center;width:27px;height:27px;border:1px solid #ecd5d2;border-radius:8px;background:#fff8f7;color:#a54b40}
+.financeDetailDelete svg{width:13px;height:13px}
+.livestockFinanceMetric.lossMetric>summary>strong{color:#a64439}
+
+.livestockInventoryHeading{margin:12px 0 8px;color:#52644f;font-size:13px;font-weight:850}
+.livestockInventoryLog>strong{display:block;margin:8px 0;color:#52644f;font-size:11px}
+
+/* Latin numerals + centered livestock header + compact centered mortality card. */
+html,body{font-variant-numeric:lining-nums tabular-nums}
+.datePill.periodPill{position:relative;cursor:pointer}
+.datePill.periodPill .periodLabel{font-size:14px;font-weight:800;white-space:nowrap}
+.datePill.periodPill input[type="month"]{position:absolute;inset:0;width:100%;max-width:none!important;height:100%;margin:0;opacity:0;cursor:pointer}
+@media(max-width:650px){.datePill.periodPill .periodLabel{font-size:12px}}
+
+.sheepManagerHeading,.poultryManagerHeading{justify-content:center;text-align:center;min-height:auto;padding:2px 0 9px;gap:10px}
+.sheepManagerHeading>div:first-of-type,.poultryManagerHeading>div:first-of-type{text-align:center}
+.sheepStats,.poultryStats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sheepStat.statDeath,.poultryStat.statDeath{grid-column:1 / -1;justify-self:center;width:min(260px,68%);height:auto;min-height:70px;padding:8px 14px 8px 58px;gap:3px;border-radius:14px}
+.sheepStat.statDeath>span,.poultryStat.statDeath>span{font-size:11px}
+.sheepStat.statDeath>strong,.poultryStat.statDeath>strong{font-size:17px}
+.sheepStat.statDeath .sheepStatHint,.poultryStat.statDeath .poultryStatHint{font-size:9px}
+.sheepStat.statDeath>span:before,.poultryStat.statDeath>span:before{left:9px;width:40px;height:40px;font-size:22px}
+.sheepStat.statDeath>span:after,.poultryStat.statDeath>span:after{left:37px;top:8px;width:17px;height:17px;font-size:11px;line-height:17px}
+@media(max-width:650px){
+ .sheepManagerHeading,.poultryManagerHeading{min-height:auto;padding:2px 0 8px;gap:8px}
+ .sheepStat.statDeath,.poultryStat.statDeath{width:min(218px,64%);height:auto;min-height:64px;padding:7px 10px 7px 52px}
+ .sheepStat.statDeath>span,.poultryStat.statDeath>span{font-size:10px}
+ .sheepStat.statDeath>strong,.poultryStat.statDeath>strong{font-size:15px}
+ .sheepStat.statDeath>span:before,.poultryStat.statDeath>span:before{left:8px;width:36px;height:36px;font-size:20px}
+ .sheepStat.statDeath>span:after,.poultryStat.statDeath>span:after{left:33px;top:7px;width:15px;height:15px;font-size:10px;line-height:15px}
+}
